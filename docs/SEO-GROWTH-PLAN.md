@@ -9,7 +9,7 @@
 | **A. Job-alert sites** | assamjobalerts.com, assamcareer.com, jobs.sentinelassam.com, nenow.in/assam-career, assam.sarkarijobs.com, freshersvoice, Adda247 job pages | Speed. They publish within hours of a notice, run Telegram/WhatsApp funnels, and have years of archive | **Evergreen exam hubs** (one URL per exam that is updated every cycle, so it keeps its authority) plus *preparation* tied to each notice. Copy-paste job blogs cannot offer the real papers and answers |
 | **B. Exam-prep / GK sites** | assaminfo.com, assamboardexam.com, learnspotassam, spmiasacademy.com blog, Adda247, Testbook | Volume of GK lists and mock tests | **Real papers as text with answer sources** (done: 23 papers, 2,398 questions), topic pages built from real data, source-checked Assam history |
 
-**Honest expectation:** a new site on `axomrank.github.io/axomrank-blog` will not reach the top of Google for "ADRE notification" against Sentinel or Adda247 in weeks. The route to #1 is:
+**Honest expectation:** a new site on `axomrank.com/axomrank-blog` will not reach the top of Google for "ADRE notification" against Sentinel or Adda247 in weeks. The route to #1 is:
 1. **Months 1–3:** win the long tail (one paper, one topic, one exact question) where competitors only have PDFs.
 2. **Months 3–6:** win the exam-hub queries ("ADRE syllabus", "APSC CCE previous year paper") as authority grows.
 3. **Months 6+:** compete on notification and result queries, using the hubs plus speed.

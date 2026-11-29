@@ -8,17 +8,17 @@ Last updated 18 November 2026. The account holds **16 repositories**: 15 public 
 |---|---|---|
 | Learn | `axomrank-app` (**private**: the app, AxomRank's core product) | axomrank.pages.dev (Cloudflare Pages, direct upload) |
 | Home | `axomrank.github.io` (public home page; the name is required for the user site) | axomrank.github.io |
-| Learn | `floor-test-simulator` | axomrank.github.io/floor-test-simulator |
-| History | `ahom-kingdom-history` (includes the Ahom Kings lessons in `lessons/`) | axomrank.github.io/ahom-kingdom-history, lessons at axomrank.github.io/ahom-kingdom-history/lessons and ahom-lessons.pages.dev |
-| History | `assam-history-map` | axomrank.github.io/assam-history-map |
-| History | `assam-history-characters` | axomrank.github.io/assam-history-characters |
-| History | `assam-visual-archive` | axomrank.github.io/assam-visual-archive |
-| History | `assam-heritage-ai-art` | axomrank.github.io/assam-heritage-ai-art |
+| Learn | `floor-test-simulator` | axomrank.com/floor-test-simulator |
+| History | `ahom-kingdom-history` (includes the Ahom Kings lessons in `lessons/`) | axomrank.com/ahom-kingdom-history, lessons at axomrank.com/ahom-kingdom-history/lessons and ahom-lessons.pages.dev |
+| History | `assam-history-map` | axomrank.com/assam-history-map |
+| History | `assam-history-characters` | axomrank.com/assam-history-characters |
+| History | `assam-visual-archive` | axomrank.com/assam-visual-archive |
+| History | `assam-heritage-ai-art` | axomrank.com/assam-heritage-ai-art |
 | Data | `assam-exam-pyq` | none |
 | Data | `assam-exam-syllabus` | none |
-| Data | `assam-maps` | axomrank.github.io/assam-maps |
+| Data | `assam-maps` | axomrank.com/assam-maps |
 | Data | `assam-history-sources` | none |
-| Publishing | `axomrank-blog` | axomrank.github.io/axomrank-blog |
+| Publishing | `axomrank-blog` | axomrank.com/axomrank-blog |
 | Publishing | `assam-history-books` | none |
 | Publishing | `axomrank-brand-assets` | none |
 | Profile | `axomrank` (profile README) | github.com/axomrank |
@@ -45,7 +45,7 @@ Names are lowercase and kebab-case. They start with the subject (`assam-…`, `a
 | assamese-ai-gallery | assam-heritage-ai-art |
 | the-floor-test | floor-test-simulator |
 
-GitHub redirects the old repository URLs. For the old GitHub Pages URLs, `axomrank.github.io/404.html` sends visitors to the new path, keeping the rest of the URL. Every canonical URL, sitemap and cross-link inside the repos was rewritten to the new names.
+GitHub redirects the old repository URLs. For the old GitHub Pages URLs, `axomrank.com/404.html` sends visitors to the new path, keeping the rest of the URL. Every canonical URL, sitemap and cross-link inside the repos was rewritten to the new names.
 
 ## Removed (18 Nov 2026)
 
