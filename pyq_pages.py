@@ -31,6 +31,9 @@ EXAMS = {
     "DME": ("DME Assam", "dme-assam", "DME Assam"),
 }
 EXAM_ORDER = list(EXAMS)
+# Dataset exam codes that share a blog exam (the dataset split HS TET from TET on 29 Nov 2026;
+# the Higher Secondary papers keep their assam-tet-2021-paper-* URLs).
+EXAM_ALIASES = {"HS-TET": "TET"}
 
 ANSWER_SOURCE = {
     "official_final_key": "Official final answer key",
@@ -110,6 +113,9 @@ def load(pyq_dir):
         return None
     catalog = json.loads((pyq / "catalog.json").read_text(encoding="utf-8"))
     rows = list(csv.DictReader((pyq / "questions.csv").open(encoding="utf-8")))
+    for r in rows:
+        r["exam"] = EXAM_ALIASES.get(r["exam"], r["exam"])
+    catalog = [dict(c, exam=EXAM_ALIASES.get(c["exam"], c["exam"])) for c in catalog]
     by_paper = collections.defaultdict(list)
     for r in rows:
         by_paper[(r["exam"], str(r["year"]), r["paper_code"])].append(r)
