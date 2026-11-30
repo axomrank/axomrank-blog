@@ -10,7 +10,7 @@ Last updated 18 November 2026. The account holds **16 repositories**: 15 public 
 | Home | `axomrank.github.io` (public home page; the name is required for the user site) | axomrank.github.io |
 | Learn | `floor-test-simulator` | https://floortest.axomrank.com |
 | History | `ahom-kingdom-history` (includes the Ahom Kings lessons in `lessons/`) | https://ahom.axomrank.com, lessons at https://ahom.axomrank.com/lessons and ahom-lessons.pages.dev |
-| History | `assam-history-map` | https://assamhistory.axomrank.com |
+| History | `assam-history-map` | https://map.axomrank.com |
 | History | `assam-history-characters` | https://people.axomrank.com |
 | History | `assam-visual-archive` | https://archive.axomrank.com |
 | History | `assam-heritage-ai-art` | https://art.axomrank.com |
