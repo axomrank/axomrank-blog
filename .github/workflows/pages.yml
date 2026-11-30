@@ -20,7 +20,7 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  BASE_URL: ${{ vars.BASE_URL || 'https://axomrank.com/axomrank-blog' }}
+  BASE_URL: ${{ vars.BASE_URL || 'https://blog.axomrank.com' }}
   INDEXNOW_KEY: 2c859e69b0d1b787235cb93079a45d48
 
 jobs:

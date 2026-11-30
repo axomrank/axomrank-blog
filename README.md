@@ -2,7 +2,7 @@
 
 > AxomRank blog: free, source-checked guides for ADRE, APSC CCE, Assam TET and Assam Police, built from real previous-year papers.
 
-**[Live site](https://axomrank.com/axomrank-blog/)** · [Part of AxomRank](https://github.com/axomrank)
+**[Live site](https://blog.axomrank.com/)** · [Part of AxomRank](https://github.com/axomrank)
 
 ## At a glance
 

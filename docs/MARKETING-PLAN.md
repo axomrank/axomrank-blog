@@ -123,22 +123,22 @@ Rules for every post: real data or a named source, a clear table, an FAQ section
 
 ## 9. Launch material
 
-Use the [live blog](https://axomrank.com/axomrank-blog/) for distribution until the custom domain is active. The following drafts can be posted from the relevant AxomRank accounts.
+Use the [live blog](https://blog.axomrank.com/) for distribution until the custom domain is active. The following drafts can be posted from the relevant AxomRank accounts.
 
 **Telegram or WhatsApp quiz**
 
-ADRE practice question. Who led the Mughal forces at the Battle of Saraighat? Try the real Driver paper question and tap Show answer when you're ready. [Try the question](https://axomrank.com/axomrank-blog/question/saraighat-mughal-commander/)
+ADRE practice question. Who led the Mughal forces at the Battle of Saraighat? Try the real Driver paper question and tap Show answer when you're ready. [Try the question](https://blog.axomrank.com/question/saraighat-mughal-commander/)
 
 **Instagram caption**
 
-Revising Assam's national parks? The 2025–26 Economic Survey lists eight, including Sikhna Jwhwlao in Kokrajhar and Chirang. Save the list and try the linked APSC questions. [Read the guide](https://axomrank.com/axomrank-blog/national-parks-of-assam/)
+Revising Assam's national parks? The 2025–26 Economic Survey lists eight, including Sikhna Jwhwlao in Kokrajhar and Chirang. Save the list and try the linked APSC questions. [Read the guide](https://blog.axomrank.com/national-parks-of-assam/)
 
 **Short video script**
 
-ADRE can ask you for the Mughal commander or the emperor at Saraighat. The commander was Ram Singh of Amber. The emperor who sent him was Aurangzeb. Lachit Borphukan commanded the Ahoms. Test yourself on the three linked ADRE questions. [Read the guide](https://axomrank.com/axomrank-blog/battle-of-saraighat/)
+ADRE can ask you for the Mughal commander or the emperor at Saraighat. The commander was Ram Singh of Amber. The emperor who sent him was Aurangzeb. Lachit Borphukan commanded the Ahoms. Test yourself on the three linked ADRE questions. [Read the guide](https://blog.axomrank.com/battle-of-saraighat/)
 
 **Classroom resource**
 
-Ask learners to try one section of the culture set and note any guesses. In the discussion, open the original question and compare its answer source with the relevant guide. [Open the practice set](https://axomrank.com/axomrank-blog/assam-gk/culture-questions/)
+Ask learners to try one section of the culture set and note any guesses. In the discussion, open the original question and compare its answer source with the relevant guide. [Open the practice set](https://blog.axomrank.com/assam-gk/culture-questions/)
 
 Channel posting, partner outreach, external directory submissions and book pre-orders require access to the relevant accounts or a release decision. Use the [SEO growth plan](SEO-GROWTH-PLAN.md) for domain, Search Console and publishing status.

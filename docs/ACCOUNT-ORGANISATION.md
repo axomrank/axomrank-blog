@@ -8,17 +8,17 @@ Last updated 18 November 2026. The account holds **16 repositories**: 15 public 
 |---|---|---|
 | Learn | `axomrank-app` (**private**: the app, AxomRank's core product) | axomrank.pages.dev (Cloudflare Pages, direct upload) |
 | Home | `axomrank.github.io` (public home page; the name is required for the user site) | axomrank.github.io |
-| Learn | `floor-test-simulator` | axomrank.com/floor-test-simulator |
-| History | `ahom-kingdom-history` (includes the Ahom Kings lessons in `lessons/`) | axomrank.com/ahom-kingdom-history, lessons at axomrank.com/ahom-kingdom-history/lessons and ahom-lessons.pages.dev |
-| History | `assam-history-map` | axomrank.com/assam-history-map |
-| History | `assam-history-characters` | axomrank.com/assam-history-characters |
-| History | `assam-visual-archive` | axomrank.com/assam-visual-archive |
-| History | `assam-heritage-ai-art` | axomrank.com/assam-heritage-ai-art |
+| Learn | `floor-test-simulator` | https://floortest.axomrank.com |
+| History | `ahom-kingdom-history` (includes the Ahom Kings lessons in `lessons/`) | https://ahom.axomrank.com, lessons at https://ahom.axomrank.com/lessons and ahom-lessons.pages.dev |
+| History | `assam-history-map` | https://assamhistory.axomrank.com |
+| History | `assam-history-characters` | https://people.axomrank.com |
+| History | `assam-visual-archive` | https://archive.axomrank.com |
+| History | `assam-heritage-ai-art` | https://art.axomrank.com |
 | Data | `assam-exam-pyq` | none |
 | Data | `assam-exam-syllabus` | none |
-| Data | `assam-maps` | axomrank.com/assam-maps |
+| Data | `assam-maps` | https://maps.axomrank.com |
 | Data | `assam-history-sources` | none |
-| Publishing | `axomrank-blog` | axomrank.com/axomrank-blog |
+| Publishing | `axomrank-blog` | https://blog.axomrank.com |
 | Publishing | `assam-history-books` | none |
 | Publishing | `axomrank-brand-assets` | none |
 | Profile | `axomrank` (profile README) | github.com/axomrank |
