@@ -36,9 +36,9 @@ jobs:
           repository: axomrank/assam-exam-pyq
           path: pyq-data
           sparse-checkout: |
-            questions.csv
-            catalog.json
-            exams/*/*/figures
+            pipeline/checked_bank/papers.json
+            dataset/exams/*/*/questions/
+            dataset/exams/*/*/images/
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
