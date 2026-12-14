@@ -9,7 +9,7 @@ Pages built:
 
 Competitors mostly host scanned PDFs. These pages are text, so every question is indexable.
 
-The dataset is read from a local checkout of github.com/axomrank/assam-exam-pyq
+The hand-checked papers are read from dataset/ in a local checkout of github.com/axomrank/assam-exam-pyq
 (default ../assam-exam-pyq; CI checks it out into ./pyq-data).
 """
 import collections
@@ -108,11 +108,31 @@ def answer_letters(a):
 
 
 def load(pyq_dir):
+    """Read the hand-checked papers (records with checked: true) from dataset/ in an assam-exam-pyq checkout."""
     pyq = Path(pyq_dir)
-    if not (pyq / "questions.csv").exists():
+    meta = pyq / "pipeline" / "checked_bank" / "papers.json"
+    if not meta.exists():
         return None
-    catalog = json.loads((pyq / "catalog.json").read_text(encoding="utf-8"))
-    rows = list(csv.DictReader((pyq / "questions.csv").open(encoding="utf-8")))
+    catalog, rows = [], []
+    flag = lambda v: "1" if v else "0"
+    for m in json.loads(meta.read_text(encoding="utf-8")):
+        d = f'dataset/exams/{m["exam"]}/{m["cycle"]}'
+        catalog.append(dict(exam=m["exam"], year=int(m["cycle"]), paper_code=m["paper"], paper_title=m["title"], questions=m["questions"],
+                            note=m.get("note"), missing_q_nos=m.get("missing_q_nos") or [], source_pdf=f'{d}/papers/{m["paper"]}.pdf'))
+        for q in json.loads((pyq / d / "questions" / f'{m["paper"]}.json').read_text(encoding="utf-8")):
+            if not q.get("checked"):
+                continue
+            o = q.get("options") or {}
+            rows.append({"id": q["id"], "exam": q["exam"], "year": str(q["cycle"]), "paper_code": q["paper"], "q_no": str(q["q_no"]),
+                         "paper_title": m["title"], "conducting_body": m.get("conducting_body") or "", "booklet_set": m.get("booklet_set") or "",
+                         "source_pdf": f'{d}/papers/{m["paper"]}.pdf',
+                         "context": q.get("context") or "", "question": q.get("question") or "",
+                         **{f"option_{k.lower()}": o.get(k) or "" for k in "ABCD"},
+                         "answer": q.get("answer") or "", "answer_note": q.get("answer_note") or "", "answer_source": q.get("answer_source") or "",
+                         "images": "|".join(f"{d}/{i}" for i in q.get("images") or []),
+                         "subject": q.get("subject") or "", "topic": q.get("topic") or "", "subtopic": q.get("subtopic") or "",
+                         "needs_review": flag(q.get("needs_review")), "classification_needs_review": flag(q.get("classification_needs_review")),
+                         "editorially_revised": flag(q.get("editorially_revised")), "revision_note": q.get("revision_note") or ""})
     for r in rows:
         r["exam"] = EXAM_ALIASES.get(r["exam"], r["exam"])
     catalog = [dict(c, exam=EXAM_ALIASES.get(c["exam"], c["exam"])) for c in catalog]

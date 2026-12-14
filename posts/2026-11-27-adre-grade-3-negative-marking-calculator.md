@@ -69,4 +69,4 @@ Enter the correct and wrong counts only. The calculator derives the number left 
 ## Sources
 
 - [SLRC ADRE Grade III marking scheme](https://jobassam.in/wp-content/uploads/2024/07/ADRE-Grade-III-Syllabus.pdf), archived copy of notice SLRC-G-III/91/Advertisement/2023/11.
-- [Original 2024 Graduate booklet instructions](https://github.com/axomrank/assam-exam-pyq/blob/main/exams/ADRE/2024/source/G3-P4-Degree.pdf), first page.
+- [Original 2024 Graduate booklet instructions](https://github.com/axomrank/assam-exam-pyq/blob/main/dataset/exams/ADRE/2024/papers/G3-P4-Degree.pdf), first page.

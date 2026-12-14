@@ -47,5 +47,5 @@ Check the advertised post and its exam notice. DME issued separate technical and
 
 ## Sources
 
-- [DME Grade III non-technical source booklet](https://github.com/axomrank/assam-exam-pyq/blob/main/exams/DME/2025/source/G3-NonTechnical.pdf), open AxomRank paper archive.
+- [DME Grade III non-technical source booklet](https://github.com/axomrank/assam-exam-pyq/blob/main/dataset/exams/DME/2025/papers/G3-NonTechnical.pdf), open AxomRank paper archive.
 - [DME Assam recruitment notice index](https://dme.assam.gov.in/document-details/recruitment).
