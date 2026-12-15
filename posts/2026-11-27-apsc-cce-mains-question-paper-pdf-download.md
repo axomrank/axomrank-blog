@@ -32,5 +32,5 @@ This page provides the question booklets for written answer practice. Follow the
 
 ## Sources
 
-- [AxomRank original question-paper PDF archive](https://github.com/axomrank/assam-exam-pyq/releases/tag/pyq-original-pdfs-v1), preserved files in the download table.
+- [AxomRank question-paper download page](https://pyq.axomrank.com/download/), the same files as in the download table. They are the original papers with a light AxomRank mark and footer added.
 - [Official APSC GS V syllabus]({{base}}/syllabus/apsc-cce/). [Assam Public Service Commission](https://apsc.nic.in/), examination and question-paper notices.

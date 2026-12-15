@@ -31,5 +31,5 @@ Open the Assam Panchayat and Rural Development section for the available English
 
 ## Sources
 
-- [AxomRank original question-paper PDF archive](https://github.com/axomrank/assam-exam-pyq/releases/tag/pyq-original-pdfs-v1), preserved files in the download table.
+- [AxomRank question-paper download page](https://pyq.axomrank.com/download/), the same files as in the download table. They are the original papers with a light AxomRank mark and footer added.
 - [Gauhati High Court](https://ghconline.gov.in/), the court's notices and recruitment information. [Assam Public Service Commission](https://apsc.nic.in/), examination and question-paper notices.

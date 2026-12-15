@@ -7,14 +7,16 @@
       "cycle": "2024",
       "title": "Grade III Paper 3 (HSSLC)",
       "asset": "adre-2024-g3-p3-hsslc.pdf",
-      "bytes": 1356040,
-      "sha256": "205f3f2e78d7e6ce25f69ed6c090e2c60fd3922387b8022e778e657d0f536584",
+      "bytes": 1490817,
+      "sha256": "42333528d1eea604cf54e5d8af777c94bd2adc9a82846728eeb3b3e5a135bc6b",
       "practice": "adre-2024-grade-3-hsslc-question-paper",
       "key": {
         "asset": "adre-2024-g3-p3-hsslc-answer-key.pdf",
-        "bytes": 176018,
-        "sha256": "e7cfa2d028139532efadcd84264c7409134422e158c3781dc8f1b02151d929e3"
-      }
+        "bytes": 190867,
+        "sha256": "bee3d0b26c0935004274564633d3cf9245b14eea0c09c9668e6717b27ee6a25a",
+        "path": "dataset/exams/ADRE/2024/answer_keys/G3-P3-HSSLC_key.pdf"
+      },
+      "path": "dataset/exams/ADRE/2024/papers/G3-P3-HSSLC.pdf"
     },
     {
       "group": "adre",
@@ -22,14 +24,16 @@
       "cycle": "2024",
       "title": "Grade III Paper 4 (Graduate)",
       "asset": "adre-2024-g3-p4-degree.pdf",
-      "bytes": 605757,
-      "sha256": "f056b3f60ee7e2cc1c7557ee10f7ce981d96743b5b4c2f01a57caa60aea5c231",
+      "bytes": 675176,
+      "sha256": "a3d648e3d5b82973c05a7260ae4963a6ecaf830343a08bdc1fafdc3b0bbb1be8",
       "practice": "adre-2024-grade-3-graduate-question-paper",
       "key": {
         "asset": "adre-2024-g3-p4-degree-answer-key.pdf",
-        "bytes": 183833,
-        "sha256": "21aaf7a300ac3f6134ae7cbbdfa866ae002e573f48eff93e2db7c999aa43f49d"
-      }
+        "bytes": 198860,
+        "sha256": "f10ec4e23b4c5538c160edea7b222be1bef5374375759faaec875606714128f6",
+        "path": "dataset/exams/ADRE/2024/answer_keys/G3-P4-Degree_key.pdf"
+      },
+      "path": "dataset/exams/ADRE/2024/papers/G3-P4-Degree.pdf"
     },
     {
       "group": "adre",
@@ -37,14 +41,16 @@
       "cycle": "2024",
       "title": "Grade III Paper 5 (Driver)",
       "asset": "adre-2024-g3-p5-driver.pdf",
-      "bytes": 373777,
-      "sha256": "0a0d933dfd914734af98058b512fb36c9e9fde7804e2a1660eab5cda54eaa9c7",
+      "bytes": 441335,
+      "sha256": "624974006e7ceadffe63eb97a8113ea15f857ea5f5e604374948d3d56cf2b4bc",
       "practice": "adre-2024-grade-3-driver-question-paper",
       "key": {
         "asset": "adre-2024-g3-p5-driver-answer-key.pdf",
-        "bytes": 29114,
-        "sha256": "e5b4a177ace79bf6749fc9af2749862b7b537f297792cb2bf16446da13fb9fb2"
-      }
+        "bytes": 45012,
+        "sha256": "c570334037e9c4573e50ebe25904115e77caa819153f5204c97ace230dca0108",
+        "path": "dataset/exams/ADRE/2024/answer_keys/G3-P5-Driver_key.pdf"
+      },
+      "path": "dataset/exams/ADRE/2024/papers/G3-P5-Driver.pdf"
     },
     {
       "group": "adre",
@@ -52,14 +58,16 @@
       "cycle": "2024",
       "title": "Grade IV Paper 1 (HSLC)",
       "asset": "adre-2024-g4-p1-hslc.pdf",
-      "bytes": 472965,
-      "sha256": "86c987d1ba6bf6467b40b08a8fbee9c79c2194cf9cf1e337e175f08f0fc6c057",
+      "bytes": 540522,
+      "sha256": "0899dbe0cc0aa182d72dce6020ca1b29c83fb7136ab7fec6ef85b3046ceecfd0",
       "practice": "adre-2024-grade-4-hslc-question-paper",
       "key": {
         "asset": "adre-2024-g4-p1-hslc-answer-key.pdf",
-        "bytes": 27072,
-        "sha256": "744a66c5302058c3d385359b6b231ab0106a7ddfd913e7da31d836d0cd6b1807"
-      }
+        "bytes": 42990,
+        "sha256": "e6b73d224a31052562753db080d69b3eaefb1c031dd9c87d52325685634fbbd2",
+        "path": "dataset/exams/ADRE/2024/answer_keys/G4-P1-HSLC_key.pdf"
+      },
+      "path": "dataset/exams/ADRE/2024/papers/G4-P1-HSLC.pdf"
     },
     {
       "group": "adre",
@@ -67,14 +75,16 @@
       "cycle": "2024",
       "title": "Grade IV Paper 2 (Class VIII)",
       "asset": "adre-2024-g4-p2-classviii.pdf",
-      "bytes": 1409530,
-      "sha256": "4b40e276ec28f232e4be46e3011fff339e006a7e6ce9ece53216d95a107c6361",
+      "bytes": 1559591,
+      "sha256": "6dbb3bf3defdac6a2057dee710282970b2f686f1680eaea52283a27b27fd156e",
       "practice": "adre-2024-grade-4-class-8-question-paper",
       "key": {
         "asset": "adre-2024-g4-p2-classviii-answer-key.pdf",
-        "bytes": 27392,
-        "sha256": "ca05b199cf22f1411cd9578cc8e4c489b11d51533986faa79939bc407e974d81"
-      }
+        "bytes": 43312,
+        "sha256": "b9eee7d6dd473b9a1567c43b2a97f8b36c07c764c6a1ff4a39e25d5f596a3bae",
+        "path": "dataset/exams/ADRE/2024/answer_keys/G4-P2-ClassVIII_key.pdf"
+      },
+      "path": "dataset/exams/ADRE/2024/papers/G4-P2-ClassVIII.pdf"
     },
     {
       "group": "adre",
@@ -82,9 +92,10 @@
       "cycle": "2022",
       "title": "Grade III Paper 3 (HSSLC)",
       "asset": "adre-2022-g3-p3-hsslc.pdf",
-      "bytes": 1829960,
-      "sha256": "97ef4cbe0afed504e094c4625cc9c4a91d3ed65f5a86f6c324246426f5f1937f",
-      "practice": "adre-2022-grade-3-hsslc-question-paper"
+      "bytes": 1950109,
+      "sha256": "caf6d6d1a0262bea77227553b31caad5301d369c1d50f005d249237345d60e77",
+      "practice": "adre-2022-grade-3-hsslc-question-paper",
+      "path": "dataset/exams/ADRE/2022/papers/G3-P3-HSSLC.pdf"
     },
     {
       "group": "adre",
@@ -92,9 +103,10 @@
       "cycle": "2022",
       "title": "Grade III Paper 4 (Graduate)",
       "asset": "adre-2022-g3-p4-degree.pdf",
-      "bytes": 2050910,
-      "sha256": "d5aa4c65a070538c2feb77018a59a50b674a8ad240d46fbb93f1f384a395a68b",
-      "practice": "adre-2022-grade-3-graduate-question-paper"
+      "bytes": 2173680,
+      "sha256": "b94f172bb9abad96976d69af6729ff8f680b68d1f2c55f89bd89d50232e01eba",
+      "practice": "adre-2022-grade-3-graduate-question-paper",
+      "path": "dataset/exams/ADRE/2022/papers/G3-P4-Degree.pdf"
     },
     {
       "group": "adre",
@@ -102,9 +114,10 @@
       "cycle": "2022",
       "title": "Grade III Paper 5 (Driver)",
       "asset": "adre-2022-g3-p5-driver.pdf",
-      "bytes": 1902361,
-      "sha256": "c61f7507f4b830b920dc06955923dc0d15eb83aa0ab01d8cb4a817d56fcc1678",
-      "practice": "adre-2022-grade-3-driver-question-paper"
+      "bytes": 2021018,
+      "sha256": "fffce0a197592cddf9441ac572b654eb544804230fc13ba39bc37988ce61d4e7",
+      "practice": "adre-2022-grade-3-driver-question-paper",
+      "path": "dataset/exams/ADRE/2022/papers/G3-P5-Driver.pdf"
     },
     {
       "group": "adre",
@@ -112,9 +125,10 @@
       "cycle": "2022",
       "title": "Grade IV Paper 1 (HSLC)",
       "asset": "adre-2022-g4-p1-hslc.pdf",
-      "bytes": 2028196,
-      "sha256": "0209e357068f4076640fde57a2dff22aee1b8856287f6d8a14bdb1dd3dd23a1f",
-      "practice": "adre-2022-grade-4-hslc-question-paper"
+      "bytes": 2183954,
+      "sha256": "80fe88d338091c14614bc42f7895575d7d10ed995d165f0eef29e485f1d810d1",
+      "practice": "adre-2022-grade-4-hslc-question-paper",
+      "path": "dataset/exams/ADRE/2022/papers/G4-P1-HSLC.pdf"
     },
     {
       "group": "adre",
@@ -122,9 +136,10 @@
       "cycle": "2022",
       "title": "Grade IV Paper 2 (Class VIII)",
       "asset": "adre-2022-g4-p2-classviii.pdf",
-      "bytes": 2029983,
-      "sha256": "107d8bad28d0d1f7ac983737862f11a011865ecf0c5b24cbc8c2efa5ca32550f",
-      "practice": "adre-2022-grade-4-class-8-question-paper"
+      "bytes": 2183697,
+      "sha256": "7baab9abb2c2fe085281c51940676272ba9088a426758b09514d60fb1edbffb6",
+      "practice": "adre-2022-grade-4-class-8-question-paper",
+      "path": "dataset/exams/ADRE/2022/papers/G4-P2-ClassVIII.pdf"
     },
     {
       "group": "apsc-cdpo",
@@ -132,8 +147,9 @@
       "cycle": "2023",
       "title": "Anthropology",
       "asset": "apsc-cdpo-2023-anthropology-cdpo-33-2023.pdf",
-      "bytes": 2203867,
-      "sha256": "44f00928fa1cd40899f7757fbc497f92b771351f89447ef8ef6765989a908daa"
+      "bytes": 2118171,
+      "sha256": "2bff33d3b5bc98a290e3b30f163479be03bf46ffeb5bbc0ea9549726a1649474",
+      "path": "dataset/exams/APSC-CDPO/2023/papers/Anthropology-CDPO-33-2023.pdf"
     },
     {
       "group": "apsc-cdpo",
@@ -141,8 +157,9 @@
       "cycle": "2023",
       "title": "Child Development",
       "asset": "apsc-cdpo-2023-child-dev-cdpo-33-2023.pdf",
-      "bytes": 2717560,
-      "sha256": "3e6fffd47b318da039b3ccccd9d0bf0058e11225edcd063b2460fdf9e888a225"
+      "bytes": 2595003,
+      "sha256": "ff1424458c88c4443fddca46603837ee97b8681d877d986b735d4e4ce41742c8",
+      "path": "dataset/exams/APSC-CDPO/2023/papers/Child-Dev-CDPO-33-2023.pdf"
     },
     {
       "group": "apsc-cdpo",
@@ -150,8 +167,9 @@
       "cycle": "2023",
       "title": "Criminology",
       "asset": "apsc-cdpo-2023-criminology-cdpo-33-2023.pdf",
-      "bytes": 3553598,
-      "sha256": "facbcb75b41de5a2dcd39fa836163eb9f1696e0c1e68688d8b57f8a42110ab10"
+      "bytes": 3389354,
+      "sha256": "74d026103191ac03e824e2ce4dc88254d543289dd0831c8d45851ddfd7dcc84a",
+      "path": "dataset/exams/APSC-CDPO/2023/papers/Criminology-CDPO-33-2023.pdf"
     },
     {
       "group": "apsc-cdpo",
@@ -159,8 +177,9 @@
       "cycle": "2023",
       "title": "Economics",
       "asset": "apsc-cdpo-2023-eco-cdpo-33-2023.pdf",
-      "bytes": 2977223,
-      "sha256": "efdfb6e012b9ce1d3e56755cbcc38393341366bf2e3909d2685dec3b083c9478"
+      "bytes": 2857929,
+      "sha256": "22880d20df9d56517cf72d043feac56322fba1d778fa604b3ba5da6f92763d71",
+      "path": "dataset/exams/APSC-CDPO/2023/papers/Eco-CDPO-33-2023.pdf"
     },
     {
       "group": "apsc-cdpo",
@@ -168,8 +187,9 @@
       "cycle": "2023",
       "title": "Education and Psychology",
       "asset": "apsc-cdpo-2023-edupsych-cdpo-33-2023.pdf",
-      "bytes": 3493726,
-      "sha256": "5832f1c9c7e5a446f7aab482ccd3ba699dba335351b80baadd837971ef7dfacd"
+      "bytes": 3392275,
+      "sha256": "f0e6262e04c8e56742198622ccc937ffa4f64e8c8aacbf217fbc2c1d6b4e24c9",
+      "path": "dataset/exams/APSC-CDPO/2023/papers/EduPsych-CDPO-33-2023.pdf"
     },
     {
       "group": "apsc-cdpo",
@@ -177,8 +197,9 @@
       "cycle": "2023",
       "title": "General English",
       "asset": "apsc-cdpo-2023-eng-cdpo-33-2023.pdf",
-      "bytes": 961391,
-      "sha256": "b630e10c0a494016fb0052d8aee9adc9008ac8565a2487bcbdc7ce4382b7dbcb"
+      "bytes": 988248,
+      "sha256": "7281a9c9146baefb960f7336d033049a40bc25ff62ded5f458154a124c07cfac",
+      "path": "dataset/exams/APSC-CDPO/2023/papers/Eng-CDPO-33-2023.pdf"
     },
     {
       "group": "apsc-cdpo",
@@ -186,8 +207,9 @@
       "cycle": "2023",
       "title": "General Studies",
       "asset": "apsc-cdpo-2023-gk-cdpo-33-2023.pdf",
-      "bytes": 6182748,
-      "sha256": "fe660dacb49bef71ced66888131da81ad957965831ad3478559cba78b91dcc52"
+      "bytes": 5979466,
+      "sha256": "585689a4010b42b0b975867aa0cd49c34bd90274b9f8b6e77079e07219d54941",
+      "path": "dataset/exams/APSC-CDPO/2023/papers/GK-CDPO-33-2023.pdf"
     },
     {
       "group": "apsc-cdpo",
@@ -195,8 +217,9 @@
       "cycle": "2023",
       "title": "Home Science",
       "asset": "apsc-cdpo-2023-homesc-cdpo-33-2023.pdf",
-      "bytes": 2490804,
-      "sha256": "d6ba86bc1d44692d9f9c63b0295b22d673516f581b9f9a62d7bac58649573d03"
+      "bytes": 2385468,
+      "sha256": "ae3a5d8d959606488134e1dee40ce3472f29f96f7fc06b7586aa68b6d45bcc9b",
+      "path": "dataset/exams/APSC-CDPO/2023/papers/HomeSc-CDPO-33-2023.pdf"
     },
     {
       "group": "apsc-cdpo",
@@ -204,8 +227,9 @@
       "cycle": "2023",
       "title": "Labour and Social Welfare",
       "asset": "apsc-cdpo-2023-labsowel-cdpo-33-2023.pdf",
-      "bytes": 3299070,
-      "sha256": "6b0e9e67f15c222b4dea0afbb75f7b69ca3c81bdabe87f86af2b7ed1bdfcba75"
+      "bytes": 3127319,
+      "sha256": "92718381380d046c8bf02318a3e6ffd8c72e127610ccc07f21eab68db046557a",
+      "path": "dataset/exams/APSC-CDPO/2023/papers/LabSoWel-CDPO-33-2023.pdf"
     },
     {
       "group": "apsc-cdpo",
@@ -213,8 +237,9 @@
       "cycle": "2023",
       "title": "Nutrition",
       "asset": "apsc-cdpo-2023-nutrition-cdpo-33-2023.pdf",
-      "bytes": 2275623,
-      "sha256": "c19ee8c5df0f81b38f680af6874e02cbee1edb516425560f0a26e375eab84761"
+      "bytes": 2178493,
+      "sha256": "cfd3a1b38241f516419d232f2b8cc5b864d97fae0ac1622508b73860c53c64a2",
+      "path": "dataset/exams/APSC-CDPO/2023/papers/Nutrition-CDPO-33-2023.pdf"
     },
     {
       "group": "apsc-cdpo",
@@ -222,8 +247,9 @@
       "cycle": "2023",
       "title": "Philosophy",
       "asset": "apsc-cdpo-2023-philosophy-cdpo-33-2023.pdf",
-      "bytes": 2554554,
-      "sha256": "7e289d52b8556578b3d97fd4f4ede5b45ea97362db3c9d00afe1a65fd0683177"
+      "bytes": 2445461,
+      "sha256": "4e76660578cdcdec8b25372905bcd209eacce8d915e7a21dcf154283abb87fc8",
+      "path": "dataset/exams/APSC-CDPO/2023/papers/Philosophy-CDPO-33-2023.pdf"
     },
     {
       "group": "apsc-cdpo",
@@ -231,8 +257,9 @@
       "cycle": "2023",
       "title": "Social Work",
       "asset": "apsc-cdpo-2023-socialworks-cdpo-33-2023.pdf",
-      "bytes": 3316960,
-      "sha256": "6d7ba1b76f0a457706fcef1554133340cf17bd3a3f85b182f03d7da254e6c657"
+      "bytes": 3179076,
+      "sha256": "111ce6b227a10989e838f301c5e3bfa58a4610bef1bc94f61b2c5ebfa88b2115",
+      "path": "dataset/exams/APSC-CDPO/2023/papers/SocialWorks-CDPO-33-2023.pdf"
     },
     {
       "group": "apsc-cdpo",
@@ -240,8 +267,9 @@
       "cycle": "2023",
       "title": "Sociology",
       "asset": "apsc-cdpo-2023-sociology-cdpo-33-2023.pdf",
-      "bytes": 5673332,
-      "sha256": "71dcd388a6d3d029461a1752574c11a28646ba257c1cb8cf997d3c2cb999d847"
+      "bytes": 5480945,
+      "sha256": "34b6196cb544779bf0ed286ab85dfd53751d40a20f3df9505ac694f5fc8df7e3",
+      "path": "dataset/exams/APSC-CDPO/2023/papers/Sociology-CDPO-33-2023.pdf"
     },
     {
       "group": "apsc-engineering",
@@ -249,8 +277,9 @@
       "cycle": "2025",
       "title": "General Studies",
       "asset": "apsc-ae-phe-2025-ae-phe-gs-qp-31-2025.pdf",
-      "bytes": 8030080,
-      "sha256": "0b08a7b1ab89800e66dadeddb4176886034a788e50ae0d4cd1a2c2847937e291"
+      "bytes": 8068438,
+      "sha256": "d11ec17e821101e47ab6eb279547f0ce63185e2fbf0ba929f4d29b7730dcbee0",
+      "path": "dataset/exams/APSC-AE-PHE/2025/papers/AE-PHE-GS-QP-31-2025.pdf"
     },
     {
       "group": "apsc-engineering",
@@ -258,8 +287,9 @@
       "cycle": "2023",
       "title": "General Studies",
       "asset": "apsc-ae-phe-2023-gs-ae-phe-28-2023.pdf",
-      "bytes": 6244362,
-      "sha256": "27184c2e9106273b034b46a55772459bf9455bf71764508de5144a4f839663db"
+      "bytes": 5970085,
+      "sha256": "ec453f487d1ef17eed83bbe78258b8e24eef5121a8fe71bd2b9e99e26373d0e1",
+      "path": "dataset/exams/APSC-AE-PHE/2023/papers/GS-AE-PHE-28-2023.pdf"
     },
     {
       "group": "apsc-engineering",
@@ -267,8 +297,9 @@
       "cycle": "2023",
       "title": "General Studies",
       "asset": "apsc-ae-pwd-2023-gs-ae-pwd.pdf",
-      "bytes": 4252377,
-      "sha256": "0530e79a8ead432a62b963f09d079b755620d88db071d8b1dbfc2ca44494cff2"
+      "bytes": 4074861,
+      "sha256": "342d268b332d487519b5a8b4d51cbc0d5dda08fe15600019891953b8cfe0488f",
+      "path": "dataset/exams/APSC-AE-PWD/2023/papers/GS-AE-PWD.pdf"
     },
     {
       "group": "apsc-engineering",
@@ -276,8 +307,9 @@
       "cycle": "2025",
       "title": "General Studies",
       "asset": "apsc-ae-wrd-civil-2025-ae-civil-wrd-gs-paper-i-13-2025.pdf",
-      "bytes": 2919499,
-      "sha256": "b752104f8f01729d00b7ab0dcd176de93b57050c0e1fc531089f61d7057d13e9"
+      "bytes": 2961257,
+      "sha256": "b6f6b9be6d4e72843bc2111d7905b3519fb3cc7cddf798386e33169d204da02c",
+      "path": "dataset/exams/APSC-AE-WRD-Civil/2025/papers/AE-Civil-WRD-GS-Paper-I-13-2025.pdf"
     },
     {
       "group": "apsc-engineering",
@@ -285,8 +317,9 @@
       "cycle": "2025",
       "title": "General Studies and English",
       "asset": "apsc-ae-wrd-mechanical-2025-ae-mecha-wrd-gs-ge-paper-ii-15-2025.pdf",
-      "bytes": 2085058,
-      "sha256": "970db751a9d2e1dcb6ed02a76557ab13f663744b26ef8581cef148ebed5b855a"
+      "bytes": 2120989,
+      "sha256": "f193795c79929b301012dec0050e2b18f1fee5c7b7c5171abe86dc5d8c1cf9e0",
+      "path": "dataset/exams/APSC-AE-WRD-Mechanical/2025/papers/AE-Mecha-WRD-GS-GE-Paper-II-15-2025.pdf"
     },
     {
       "group": "apsc-engineering",
@@ -294,8 +327,9 @@
       "cycle": "2025",
       "title": "General Studies",
       "asset": "apsc-assistant-architect-2025-gs-asst-architect-pwd-02-2025.pdf",
-      "bytes": 3332458,
-      "sha256": "e58b92b9631240250c94de0e830ff32d7ddc62769b6a0eae6eeb19416043e1c2"
+      "bytes": 3374727,
+      "sha256": "2793269c3390220e973632786c9ffde5127f371c42bccfc1166c3b38c70bbabc",
+      "path": "dataset/exams/APSC-Assistant-Architect/2025/papers/GS-Asst-Architect-PWD-02-2025.pdf"
     },
     {
       "group": "apsc-engineering",
@@ -303,8 +337,9 @@
       "cycle": "2025",
       "title": "General Studies and English",
       "asset": "apsc-je-fishery-2025-je-civil-fishery-gs-ge-qp-17-2025.pdf",
-      "bytes": 1868873,
-      "sha256": "327101c48c534479bb422bdab4ab56615a244e41f2af3c913f31c275bc324297"
+      "bytes": 1637971,
+      "sha256": "76e0f132fdf1bdf15ad34be13938f6486e88b1c3c56de1d9513ae36f93ba0fa7",
+      "path": "dataset/exams/APSC-JE-Fishery/2025/papers/JE-Civil-Fishery-GS-GE-QP-17-2025.pdf"
     },
     {
       "group": "apsc-engineering",
@@ -312,8 +347,9 @@
       "cycle": "2025",
       "title": "General Studies",
       "asset": "apsc-je-phe-2025-je-phe-gs-qp-27-2025.pdf",
-      "bytes": 8049507,
-      "sha256": "5fd71ae2e2ca91ba8c7c5818df2f88acf6c40bd7ced34936f401563ef12d30c9"
+      "bytes": 7896143,
+      "sha256": "3db095ebd07a21811b71a1c1d202d9871459acc720b39978a8c274b3887153e0",
+      "path": "dataset/exams/APSC-JE-PHE/2025/papers/JE-PHE-GS-QP-27-2025.pdf"
     },
     {
       "group": "apsc-engineering",
@@ -321,8 +357,9 @@
       "cycle": "2023",
       "title": "General Studies",
       "asset": "apsc-je-phe-2023-gs-je-phe-29-2023.pdf",
-      "bytes": 2006600,
-      "sha256": "1437338414dc7aa7065599969f469dbea14f0cc57d90ceb0d95632478a4840fa"
+      "bytes": 2045933,
+      "sha256": "c9d8f854fa63c4ceebe3b15b48ae3f17e305d75be6a19901a5a0dd17900ebc65",
+      "path": "dataset/exams/APSC-JE-PHE/2023/papers/GS-JE-PHE-29-2023.pdf"
     },
     {
       "group": "apsc-engineering",
@@ -330,8 +367,9 @@
       "cycle": "2025",
       "title": "General Studies and English",
       "asset": "apsc-je-pwd-civil-2025-gs-and-general-english-je-civil-pwd-05-2025.pdf",
-      "bytes": 2849693,
-      "sha256": "8d3928220f068e2d6fb83b3fb7b92d653957b4fce586890ee44c7da82c311718"
+      "bytes": 2892322,
+      "sha256": "862b0f1903e73230184318936ded05a43e081a6f98d5a31f529640ce805ea5b8",
+      "path": "dataset/exams/APSC-JE-PWD-Civil/2025/papers/GS-and-General-English-JE-Civil-PWD-05-2025.pdf"
     },
     {
       "group": "apsc-engineering",
@@ -339,8 +377,9 @@
       "cycle": "2026",
       "title": "General Studies",
       "asset": "apsc-je-pwd-electrical-2026-03-2026-je-generalstudies-qp.pdf",
-      "bytes": 4465769,
-      "sha256": "24974d0fc16e9e5a50c0936dad2fbbb002f81179a5904a741aee2b17e8b47ce7"
+      "bytes": 4510898,
+      "sha256": "5c08571532ade9da0fa7f98bee31849db7114d312ab2963d174d4d9dce1dc061",
+      "path": "dataset/exams/APSC-JE-PWD-Electrical/2026/papers/03-2026-JE-GeneralStudies-QP.pdf"
     },
     {
       "group": "apsc-engineering",
@@ -348,8 +387,9 @@
       "cycle": "2024",
       "title": "General Studies and English",
       "asset": "apsc-je-pwd-mechanical-2024-gs-ge-je-pwd-10-2024.pdf",
-      "bytes": 2560231,
-      "sha256": "310daecc5179915416e7fca6d9ec9cba554be9000f3876a1de4112ed6e51f050"
+      "bytes": 2414177,
+      "sha256": "287bcafa97ef3d7ed65fab650bc568dd20f5019444addca1dd88ce76085df184",
+      "path": "dataset/exams/APSC-JE-PWD-Mechanical/2024/papers/GS-GE-JE-PWD-10-2024.pdf"
     },
     {
       "group": "apsc-engineering",
@@ -357,8 +397,9 @@
       "cycle": "2025",
       "title": "General Studies",
       "asset": "apsc-je-soil-conservation-2025-je-soil-civil-gk-qp-26-2025.pdf",
-      "bytes": 6728517,
-      "sha256": "7ed86a7604b55c21c230b4892253c5451e3111f73323a81c60b34b229d6d13fe"
+      "bytes": 6766568,
+      "sha256": "61cc8ae17299ec8129941e1aa9303c19e2b40ae4527c276f3b27e5df8182c9c0",
+      "path": "dataset/exams/APSC-JE-Soil-Conservation/2025/papers/JE-Soil-Civil-GK-QP-26-2025.pdf"
     },
     {
       "group": "apsc-engineering",
@@ -366,8 +407,9 @@
       "cycle": "2025",
       "title": "General Studies",
       "asset": "apsc-je-wrd-civil-2025-general-studies-general-english-14-2025.pdf",
-      "bytes": 1976491,
-      "sha256": "5b4daab375582bb27cb10b571746fa083a4afadf063eb53f7175bf96f946c0ad"
+      "bytes": 2011211,
+      "sha256": "d8f2fe09020ebbdb940be14f6ef6d74ee8f8d78e62de8974742955505760dafd",
+      "path": "dataset/exams/APSC-JE-WRD-Civil/2025/papers/General-Studies-General-English-14-2025.pdf"
     },
     {
       "group": "apsc-engineering",
@@ -375,8 +417,9 @@
       "cycle": "2025",
       "title": "General Studies and English",
       "asset": "apsc-je-wrd-mechanical-2025-je-mechanical-18-2025-gs-eng.pdf",
-      "bytes": 2325269,
-      "sha256": "c178de391cdff8e16be435ecb6c8c038f765d94cfd5bab5263dac171b979c31c"
+      "bytes": 2365197,
+      "sha256": "04c7bc318997ad64f537d2f9892b1dde690eb24438e772f4683f6920ec38408a",
+      "path": "dataset/exams/APSC-JE-WRD-Mechanical/2025/papers/JE-Mechanical-18-2025-GS-Eng.pdf"
     },
     {
       "group": "apsc-engineering",
@@ -384,8 +427,9 @@
       "cycle": "2024",
       "title": "General Studies",
       "asset": "apsc-motor-vehicle-inspector-2024-gs-mvi-08-2024.pdf",
-      "bytes": 4428358,
-      "sha256": "36c146e42328bc128446e4b0e82f3cc411420b0ba4013db140cfa4fe344dbb05"
+      "bytes": 4253075,
+      "sha256": "075431a23322bec935755ec03c2d7d6217f4781d989ea9cd2a0a6d686840b36e",
+      "path": "dataset/exams/APSC-Motor-Vehicle-Inspector/2024/papers/GS-MVI-08-2024.pdf"
     },
     {
       "group": "apsc-engineering",
@@ -393,8 +437,9 @@
       "cycle": "2025",
       "title": "General Studies and English",
       "asset": "apsc-urban-technical-officer-2025-uto-gs-general-eng-question-paper-29-2025.pdf",
-      "bytes": 5260427,
-      "sha256": "3d1c49999562439244803c33e9ea2723d72c3c49645e0cc184d50418fb7d727e"
+      "bytes": 5031245,
+      "sha256": "764303cb56b4c3cbdfee644d20dbedf2f7cf7554b384ba9efe2c04da3cef0d3e",
+      "path": "dataset/exams/APSC-Urban-Technical-Officer/2025/papers/UTO-GS-General-Eng-Question-Paper-29-2025.pdf"
     },
     {
       "group": "apsc-engineering",
@@ -402,8 +447,9 @@
       "cycle": "2023",
       "title": "General Studies and English",
       "asset": "apsc-urban-technical-officer-2023-urban-tech-gs-gen-eng-16-2023.pdf",
-      "bytes": 3727989,
-      "sha256": "5a6204977b4c2cb6a11c8ea0a780b8c6153a945e9032b774d910005d777eb60c"
+      "bytes": 3766619,
+      "sha256": "db452e5421011c3675f0bfa228963c12237525ff8d7a4d5e292060180046484b",
+      "path": "dataset/exams/APSC-Urban-Technical-Officer/2023/papers/Urban-Tech-GS-Gen-Eng-16-2023.pdf"
     },
     {
       "group": "apsc-forensic",
@@ -411,8 +457,9 @@
       "cycle": "2023",
       "title": "Chemistry and Instruments",
       "asset": "apsc-chemical-examiner-2023-chem-sophins-chex-27-2023.pdf",
-      "bytes": 3166040,
-      "sha256": "1fff13f7ea19380eb45274c5c278e3cf35a0d19c88de81a29a91481f5c15791d"
+      "bytes": 3026023,
+      "sha256": "e598f4ece3904ca849e9d7d4a03beb0b053108adac4fa15432e4176d37614f93",
+      "path": "dataset/exams/APSC-Chemical-Examiner/2023/papers/Chem-SophIns-CHEX-27-2023.pdf"
     },
     {
       "group": "apsc-forensic",
@@ -420,8 +467,9 @@
       "cycle": "2023",
       "title": "General Awareness and Acts",
       "asset": "apsc-chemical-examiner-2023-ga-acts-rules-chex-27-2023.pdf",
-      "bytes": 3363615,
-      "sha256": "b781745f5f9c0c864a57ee3896e3228ba81c9833a9860fd1e25c73f77d036f77"
+      "bytes": 3190136,
+      "sha256": "599ee0295538b3adcf29b3e57a06c1a49af8e89195bfbb1e493bfa71d86d8d60",
+      "path": "dataset/exams/APSC-Chemical-Examiner/2023/papers/GA-Acts-Rules-CHEX-27-2023.pdf"
     },
     {
       "group": "apsc-forensic",
@@ -429,8 +477,9 @@
       "cycle": "2025",
       "title": "Biology and General Studies",
       "asset": "apsc-forensic-scientific-officer-2025-sci-offic-bio-gs-directorate-01-2025.pdf",
-      "bytes": 2377300,
-      "sha256": "6f7a11084fc439f94f36855e4bd1602ff89f3052d69ed09a7f1204c4336c2dff"
+      "bytes": 2412020,
+      "sha256": "9003668aad753ca3b831e40f6c9fcfc668cab81a378caa589f8722d084fb5170",
+      "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2025/papers/Sci-Offic-Bio-GS-Directorate-01-2025.pdf"
     },
     {
       "group": "apsc-forensic",
@@ -438,8 +487,9 @@
       "cycle": "2025",
       "title": "Biology and General Studies (2)",
       "asset": "apsc-forensic-scientific-officer-2025-sci-offic-bio-gs-regilab-01-2025.pdf",
-      "bytes": 2523011,
-      "sha256": "18e98f5c087322f1596e400ba9231e0887eec2b85a31e8265d352c19d1f5cdc3"
+      "bytes": 2557731,
+      "sha256": "96b24b3c7fd03de5870815c3cff76ce7eeee8409d5d90c398ca8559ba58d3782",
+      "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2025/papers/Sci-Offic-Bio-GS-RegiLab-01-2025.pdf"
     },
     {
       "group": "apsc-forensic",
@@ -447,8 +497,9 @@
       "cycle": "2025",
       "title": "Drugs and Narcotics and General Studies",
       "asset": "apsc-forensic-scientific-officer-2025-sci-offic-drugs-narco-gs-directr-01-2025.pdf",
-      "bytes": 2609412,
-      "sha256": "a856948ebdb0c5bb43e59a80861b317e7874b0d4db034cb0375a65c445c7ce1b"
+      "bytes": 2644132,
+      "sha256": "66ebb3ae6c8c6cd98509718321a62cba136ebae65d680f19d6fdb2daa172a355",
+      "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2025/papers/Sci-Offic-Drugs-Narco-GS-Directr-01-2025.pdf"
     },
     {
       "group": "apsc-forensic",
@@ -456,8 +507,9 @@
       "cycle": "2025",
       "title": "Instrumentation and General Studies",
       "asset": "apsc-forensic-scientific-officer-2025-sci-offic-inst-gs-regionallab-01-2025.pdf",
-      "bytes": 2577470,
-      "sha256": "0118d6cf079adf1e94c5e6ef695234df4cef6dc3dd8b4bc564ccff48f3b319d4"
+      "bytes": 2612190,
+      "sha256": "2e548881432bd3cffcdc426fa0aec9d3e7e822e5e2def8370a820a3aa8219670",
+      "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2025/papers/Sci-Offic-Inst-GS-RegionalLab-01-2025.pdf"
     },
     {
       "group": "apsc-forensic",
@@ -465,8 +517,9 @@
       "cycle": "2025",
       "title": "Toxicology and General Studies",
       "asset": "apsc-forensic-scientific-officer-2025-sci-offic-toxi-gs-directr-01-2025.pdf",
-      "bytes": 2538786,
-      "sha256": "5f0023263b2d2bc626f3e845b23ca6ffe377fc7e1471f1a69db87bb0a9d92da0"
+      "bytes": 2573506,
+      "sha256": "b5b485158ca48211769c3d219619f504273d94852a773cce9eca4aaa1825abe8",
+      "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2025/papers/Sci-Offic-Toxi-GS-Directr-01-2025.pdf"
     },
     {
       "group": "apsc-forensic",
@@ -474,8 +527,9 @@
       "cycle": "2023",
       "title": "Biology and General Studies",
       "asset": "apsc-forensic-scientific-officer-2023-bio-gs-jso-26-2023.pdf",
-      "bytes": 2489648,
-      "sha256": "6d938337c8f4334bce2ad4c0719e356574f5a0fac425b20ffbe9bf2a87e995d6"
+      "bytes": 2384700,
+      "sha256": "8e177bd9b6e93f3f78fcc3b4fe0138227b491606ddcb005aaf79c5328c53973f",
+      "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2023/papers/Bio-GS-JSO-26-2023.pdf"
     },
     {
       "group": "apsc-forensic",
@@ -483,8 +537,9 @@
       "cycle": "2023",
       "title": "Biology and General Studies (2)",
       "asset": "apsc-forensic-scientific-officer-2023-bio-gs-so-26-2023.pdf",
-      "bytes": 3050431,
-      "sha256": "1e4c2c677a13f19e9efe97cb9dd6a6fa6a2c45786779a5710cdbe99736193911"
+      "bytes": 2911045,
+      "sha256": "5fb52ab8fb9a9ed693fc2f60aa49028dcb4a478f24b7238fee589007271a3a68",
+      "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2023/papers/Bio-GS-SO-26-2023.pdf"
     },
     {
       "group": "apsc-forensic",
@@ -492,8 +547,9 @@
       "cycle": "2023",
       "title": "Chemistry and General Studies",
       "asset": "apsc-forensic-scientific-officer-2023-chem-gs-jso-26-2023.pdf",
-      "bytes": 2348264,
-      "sha256": "88bca8c67bfacdb20e5887ad47ef23a4429067d5f8aa629f4ad85f6686b2fa72"
+      "bytes": 2251877,
+      "sha256": "cbf2949ebd1b801837e9d3653166b762a2523d2dc819bab97414fe79ea9b82cd",
+      "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2023/papers/Chem-GS-JSO-26-2023.pdf"
     },
     {
       "group": "apsc-forensic",
@@ -501,8 +557,9 @@
       "cycle": "2023",
       "title": "Drugs and Narcotics and General Studies",
       "asset": "apsc-forensic-scientific-officer-2023-drugsnarco-gs-so-26-2023.pdf",
-      "bytes": 2460509,
-      "sha256": "4e07e4fa3830331b9dda546570f2237ed400948959b4bc57f9345c734eecbbec"
+      "bytes": 2352469,
+      "sha256": "9d8d80815cdb78b856e48c0ffaf3c44bf27c8352beb63420b3cebb889a253fb9",
+      "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2023/papers/DrugsNarco-GS-SO-26-2023.pdf"
     },
     {
       "group": "apsc-forensic",
@@ -510,8 +567,9 @@
       "cycle": "2023",
       "title": "Explosives and General Studies",
       "asset": "apsc-forensic-scientific-officer-2023-expl-gs-so-26-2023.pdf",
-      "bytes": 3959939,
-      "sha256": "09a8838051076c7c5ee82e6c33e309ad09a49f6f654b612e5a2ec06d34e6b00e"
+      "bytes": 3752272,
+      "sha256": "a4047f4b8770e022b34ff10c72b8a152e2adcb5c72d15185e1034411b44680e0",
+      "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2023/papers/Expl-GS-SO-26-2023.pdf"
     },
     {
       "group": "apsc-forensic",
@@ -519,8 +577,9 @@
       "cycle": "2023",
       "title": "Instrumentation and General Studies",
       "asset": "apsc-forensic-scientific-officer-2023-instr-gs-so-26-2023.pdf",
-      "bytes": 3349809,
-      "sha256": "6918c54987cacfdc29f4f1522adaa8e1f9e9066997d5ef3822361c938a1e44f6"
+      "bytes": 3202924,
+      "sha256": "7f5daec714d3480a34b6993f08837ac1d018253cb981c9c6d6a32f29c4bc86b0",
+      "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2023/papers/Instr-GS-SO-26-2023.pdf"
     },
     {
       "group": "apsc-forensic",
@@ -528,8 +587,9 @@
       "cycle": "2023",
       "title": "Physics and General Studies",
       "asset": "apsc-forensic-scientific-officer-2023-physics-gs-jso-26-2023.pdf",
-      "bytes": 3646576,
-      "sha256": "b9d489cb7c043f557d3c4f927490bf023dff1c9422eb3a7d7811f21e5f6c1fa2"
+      "bytes": 3479887,
+      "sha256": "b63a35f4ca1b8d1191c07a44e44db3eeae0f77716907997eb5c6be0507441f4a",
+      "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2023/papers/Physics-GS-JSO-26-2023.pdf"
     },
     {
       "group": "apsc-forensic",
@@ -537,8 +597,9 @@
       "cycle": "2023",
       "title": "Questioned Documents",
       "asset": "apsc-forensic-scientific-officer-2023-ques-docs-so-26-2023.pdf",
-      "bytes": 2936549,
-      "sha256": "6405ddbfa3107b21f7a3e6c6d08ccaab6051d4eb911e3e8506cebc8b2b0dbd03"
+      "bytes": 2812113,
+      "sha256": "953a8fc219c1bada3767433409123849cb013c423879de0baa610ffb6b4c5884",
+      "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2023/papers/Ques-Docs-SO-26-2023.pdf"
     },
     {
       "group": "apsc-forensic",
@@ -546,8 +607,9 @@
       "cycle": "2023",
       "title": "Serology and General Studies",
       "asset": "apsc-forensic-scientific-officer-2023-sero-gs-so-26-2023.pdf",
-      "bytes": 2659485,
-      "sha256": "aef59c580541d7bbc9db4b65bdf506b11fbe69eb27321647132a5549010e40e3"
+      "bytes": 2536482,
+      "sha256": "f657a1b12a09d9d4fc75ceacdf29b95d72bb6ab72566d227dcd4dba8743690bd",
+      "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2023/papers/Sero-GS-SO-26-2023.pdf"
     },
     {
       "group": "apsc-forensic",
@@ -555,8 +617,9 @@
       "cycle": "2023",
       "title": "Toxicology and General Studies",
       "asset": "apsc-forensic-scientific-officer-2023-toxic-gs-so-26-2023.pdf",
-      "bytes": 3308969,
-      "sha256": "55d3bc0570602ea5e4bf81b0e7acf17b903a5c05703f6ca2ab0d21188650a714"
+      "bytes": 3157826,
+      "sha256": "1c4643c10d6227a09ab7f5f4630fd07d8e6605510c415904e81ce3173060f92a",
+      "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2023/papers/Toxic-GS-SO-26-2023.pdf"
     },
     {
       "group": "apsc-mains",
@@ -564,8 +627,9 @@
       "cycle": "2025",
       "title": "Essay",
       "asset": "apsc-cce-mains-2025-essay-ccm-2025.pdf",
-      "bytes": 350515,
-      "sha256": "4fcc51c777a3cf408557fcb9b17c88ef22545f7cedad55f6d2d9f0ec864a9f0c"
+      "bytes": 376386,
+      "sha256": "22e82bf9601ea937973715b37633090abff772e2849f5eaa79331801fbe2d8a1",
+      "path": "dataset/exams/APSC-CCE-Mains/2025/papers/Essay_CCM_2025.pdf"
     },
     {
       "group": "apsc-mains",
@@ -573,8 +637,9 @@
       "cycle": "2025",
       "title": "General Studies I",
       "asset": "apsc-cce-mains-2025-general-studies-i-ccm-2025.pdf",
-      "bytes": 1240882,
-      "sha256": "cc6151c18aa97aa175d6e31964aee28829259b76aee453738f9c08e059eda9f8"
+      "bytes": 1268217,
+      "sha256": "1800f0ffd49b50674450e6dec49f55768168f863d9c15a15a144865cbaa33a14",
+      "path": "dataset/exams/APSC-CCE-Mains/2025/papers/GENERAL_STUDIES-I_CCM_2025.pdf"
     },
     {
       "group": "apsc-mains",
@@ -582,8 +647,9 @@
       "cycle": "2025",
       "title": "General Studies II",
       "asset": "apsc-cce-mains-2025-general-studies-ii-ccm-2025.pdf",
-      "bytes": 2667498,
-      "sha256": "58fbad9deb9f666be819304a868f709347ff5781c719a253cb531eb5b24020cf"
+      "bytes": 2697760,
+      "sha256": "0ece03662cd59e64cab4d14df679fd6b95d107913ccd331d82edd43cd78de3f5",
+      "path": "dataset/exams/APSC-CCE-Mains/2025/papers/GENERAL_STUDIES-II_CCM_2025.pdf"
     },
     {
       "group": "apsc-mains",
@@ -591,8 +657,9 @@
       "cycle": "2025",
       "title": "General Studies III",
       "asset": "apsc-cce-mains-2025-general-studies-iii-ccm-2025.pdf",
-      "bytes": 1639776,
-      "sha256": "64da83bfa5a5438504501c327bff232efa19ab49c38d577ff353c4b55d30c4d3"
+      "bytes": 1667111,
+      "sha256": "9a082eae9adbfd42932e3f889dd65bbe84fa0c4d01bee6bbce97c636798edd0a",
+      "path": "dataset/exams/APSC-CCE-Mains/2025/papers/GENERAL_STUDIES-III_CCM_2025.pdf"
     },
     {
       "group": "apsc-mains",
@@ -600,8 +667,9 @@
       "cycle": "2025",
       "title": "General Studies IV",
       "asset": "apsc-cce-mains-2025-general-studies-iv-ccm-2025.pdf",
-      "bytes": 2933375,
-      "sha256": "7b33f2e8b97d13bc95fb6ffbc0304cedc0fb50a0af6c248fa878cbf7d200822e"
+      "bytes": 2963641,
+      "sha256": "625123fd2e4bc58e2fde0a04b540ea08305f98dc76a609d7478ed06ff2ac8865",
+      "path": "dataset/exams/APSC-CCE-Mains/2025/papers/GENERAL_STUDIES-IV_CCM_2025.pdf"
     },
     {
       "group": "apsc-mains",
@@ -609,8 +677,9 @@
       "cycle": "2025",
       "title": "General Studies V",
       "asset": "apsc-cce-mains-2025-general-studies-v-ccm-2025.pdf",
-      "bytes": 1484824,
-      "sha256": "5364629f0e70562707e8718e36e310ab543a912c92e12471caccd11b86fab94a"
+      "bytes": 1512157,
+      "sha256": "7e136669c249f1d7627f829216a0c74f8eb96edaa5ddc495cad53f265edafe8f",
+      "path": "dataset/exams/APSC-CCE-Mains/2025/papers/GENERAL_STUDIES-V_CCM_2025.pdf"
     },
     {
       "group": "apsc-mains",
@@ -618,8 +687,9 @@
       "cycle": "2024",
       "title": "Essay",
       "asset": "apsc-cce-mains-2024-essay-2024.pdf",
-      "bytes": 335682,
-      "sha256": "21a427df0d73824310a9120758482270f29428d746e9b78711d70c2f1279c9eb"
+      "bytes": 351497,
+      "sha256": "98fdb809cb450addd71bbeb3348794c1fe79855d29b2040f7de552165422749b",
+      "path": "dataset/exams/APSC-CCE-Mains/2024/papers/essay_2024.pdf"
     },
     {
       "group": "apsc-mains",
@@ -627,8 +697,9 @@
       "cycle": "2024",
       "title": "General Studies I",
       "asset": "apsc-cce-mains-2024-gs-i-2024.pdf",
-      "bytes": 1358332,
-      "sha256": "42d8f770038b0de9e38d935b927ac20cd04b7da5d2366c512760792a87c74dc3"
+      "bytes": 1340692,
+      "sha256": "7a5d9f056323827115e46798b5f6ba39d7aebd00c312c14549b1101cbf2752ee",
+      "path": "dataset/exams/APSC-CCE-Mains/2024/papers/GS-I_2024.pdf"
     },
     {
       "group": "apsc-mains",
@@ -636,8 +707,9 @@
       "cycle": "2024",
       "title": "General Studies II",
       "asset": "apsc-cce-mains-2024-gs-ii-2024.pdf",
-      "bytes": 1376394,
-      "sha256": "b5fae9e87cc46ff9af1c6c4478275953a7cb71d6ee348b9e9aee6529dff6771d"
+      "bytes": 1404063,
+      "sha256": "c08ddb4b4e8a1ee300e5d4bb9a89599b2bb2f012640ff9e20f4025cd195f00c2",
+      "path": "dataset/exams/APSC-CCE-Mains/2024/papers/GS-II_2024.pdf"
     },
     {
       "group": "apsc-mains",
@@ -645,8 +717,9 @@
       "cycle": "2024",
       "title": "General Studies III",
       "asset": "apsc-cce-mains-2024-gs-iii-2024.pdf",
-      "bytes": 1599933,
-      "sha256": "bb2bf1f2c41eb328f5fa68bb1a32f17154f1cf76edeeff01ec7775134bc28a2d"
+      "bytes": 1627440,
+      "sha256": "76e69c5ccc16fedac936e5f13e2305c129e253630e8d7d73031aed721494379d",
+      "path": "dataset/exams/APSC-CCE-Mains/2024/papers/GS-III_2024.pdf"
     },
     {
       "group": "apsc-mains",
@@ -654,8 +727,9 @@
       "cycle": "2024",
       "title": "General Studies IV",
       "asset": "apsc-cce-mains-2024-gs-iv-2024.pdf",
-      "bytes": 3550135,
-      "sha256": "4c36a9cef37b4d83404566c97da4ce502a665bde2e6a384a7d4971c5cc431ebd"
+      "bytes": 3459179,
+      "sha256": "110254c63dccc62a5db0f9ccded54788be68f17d6adaa8be57c69b00c0d4b97d",
+      "path": "dataset/exams/APSC-CCE-Mains/2024/papers/GS-IV_2024.pdf"
     },
     {
       "group": "apsc-mains",
@@ -663,8 +737,9 @@
       "cycle": "2024",
       "title": "General Studies V",
       "asset": "apsc-cce-mains-2024-gs-v-2024.pdf",
-      "bytes": 1584717,
-      "sha256": "730c2b4d5e0e99f0e66e93b4e57488c3d7b0680d63f570c986b22c7caeb6c3c1"
+      "bytes": 1560934,
+      "sha256": "80f2edd396fbc96f79ca997693092fa59b43299153b1e05aa2acba1a6eeb4cb9",
+      "path": "dataset/exams/APSC-CCE-Mains/2024/papers/GS-V_2024.pdf"
     },
     {
       "group": "apsc-mains",
@@ -672,8 +747,9 @@
       "cycle": "2023",
       "title": "Essay",
       "asset": "apsc-cce-mains-2023-essay-ccm-2023.pdf",
-      "bytes": 823693,
-      "sha256": "daef617a171519c24a3a577841ab15495142dda3bbdd7cdc9ec87d155d75dd16"
+      "bytes": 849084,
+      "sha256": "bb66e305463dd5983d7482d9b7c4c76beca63037a768f81c6d176f162a458fc8",
+      "path": "dataset/exams/APSC-CCE-Mains/2023/papers/ESSAY_CCM_2023.pdf"
     },
     {
       "group": "apsc-mains",
@@ -681,8 +757,9 @@
       "cycle": "2023",
       "title": "General Studies I",
       "asset": "apsc-cce-mains-2023-gs-i-ccm-2023.pdf",
-      "bytes": 2692070,
-      "sha256": "2e42f18f25da95f8200cc75b4792e31b46ab0cb545b431a8788cc90c59c34d6c"
+      "bytes": 2719549,
+      "sha256": "a2b8a9679fd306cec8f00b87f1604c983d4b6eb2ab3ad3db0a2f4efed53469dc",
+      "path": "dataset/exams/APSC-CCE-Mains/2023/papers/GS_I_CCM_2023.pdf"
     },
     {
       "group": "apsc-mains",
@@ -690,8 +767,9 @@
       "cycle": "2023",
       "title": "General Studies II",
       "asset": "apsc-cce-mains-2023-gs-ii-ccm-2023.pdf",
-      "bytes": 3330198,
-      "sha256": "0219c3ddb4d061c276f34ac365a8fc98260d59f52511e0a947536620db81452f"
+      "bytes": 3358725,
+      "sha256": "e4f6edfe1cad10f86bd214dcc51d1f30409b1ae723570aed5d4401b222c4a85c",
+      "path": "dataset/exams/APSC-CCE-Mains/2023/papers/GS_II_CCM_2023.pdf"
     },
     {
       "group": "apsc-mains",
@@ -699,8 +777,9 @@
       "cycle": "2023",
       "title": "General Studies III",
       "asset": "apsc-cce-mains-2023-gs-iii-cce-main-2023.pdf",
-      "bytes": 1401314,
-      "sha256": "01c8a802238c53080fbbfa8f25418de38bfb98d8930cdcf73d1cf08448d3f732"
+      "bytes": 1401530,
+      "sha256": "ff22d210a3464f86f94973a41fbeb87781bac51340c1596356d31c9deea0c339",
+      "path": "dataset/exams/APSC-CCE-Mains/2023/papers/GS_III_CCE_MAIN_2023.pdf"
     },
     {
       "group": "apsc-mains",
@@ -708,8 +787,9 @@
       "cycle": "2023",
       "title": "General Studies IV",
       "asset": "apsc-cce-mains-2023-gs-iv-ccm-2023.pdf",
-      "bytes": 5666289,
-      "sha256": "0dc54c813af8c94989bc925e56314a2ca1a5b166e21d9c0169f75f86788c53a8"
+      "bytes": 5697958,
+      "sha256": "2164168844728ecaaa7428bdfcd01603ec38613ec9662ce213362d1013595d4e",
+      "path": "dataset/exams/APSC-CCE-Mains/2023/papers/GS_IV_CCM_2023.pdf"
     },
     {
       "group": "apsc-mains",
@@ -717,8 +797,9 @@
       "cycle": "2023",
       "title": "General Studies V",
       "asset": "apsc-cce-mains-2023-gs-v-ccm-2023.pdf",
-      "bytes": 980616,
-      "sha256": "a397cbfffe39d3c8a37818f38798e829b766c8983f7974fc2b391952375a743b"
+      "bytes": 1006839,
+      "sha256": "4f8714a39971db67f5932f90d74fa62ae581c218ffbbe9c41fd0972cf0acd54c",
+      "path": "dataset/exams/APSC-CCE-Mains/2023/papers/GS_V_CCM_2023.pdf"
     },
     {
       "group": "apsc-mains",
@@ -726,9 +807,10 @@
       "cycle": "2022",
       "title": "Essay",
       "asset": "apsc-cce-mains-2022-essay.pdf",
-      "bytes": 569533,
-      "sha256": "266a2c6f305bc0b8d284ea753c183f47e20b944d3e9e6dc7c15fe14ae2e4ac56",
-      "note": "Archived scan"
+      "bytes": 300358,
+      "sha256": "bb0f7900a44333dda406e5936f6263ef64af59f66f9d2c28d0270c049a6150b9",
+      "note": "Archived scan",
+      "path": "dataset/exams/APSC-CCE-Mains/2022/papers/Essay.pdf"
     },
     {
       "group": "apsc-mains",
@@ -736,9 +818,10 @@
       "cycle": "2022",
       "title": "General Studies I",
       "asset": "apsc-cce-mains-2022-gs-i.pdf",
-      "bytes": 869269,
-      "sha256": "fae1ff6200d4a4b5776f5cbeaecb21593392783cd73af867c56e4da5808a4403",
-      "note": "Archived scan"
+      "bytes": 600075,
+      "sha256": "8060358776f683c4b7938c1ce4065f8b38d41691be6995d2f43e79cca477e1b2",
+      "note": "Archived scan",
+      "path": "dataset/exams/APSC-CCE-Mains/2022/papers/GS-I.pdf"
     },
     {
       "group": "apsc-mains",
@@ -746,9 +829,10 @@
       "cycle": "2022",
       "title": "General Studies II",
       "asset": "apsc-cce-mains-2022-gs-ii.pdf",
-      "bytes": 2124666,
-      "sha256": "61bdfa0bbead7e195ccd6a98a88bea02fb59db7b8cd0ee127ff023cf7e92e02b",
-      "note": "Archived scan"
+      "bytes": 1854881,
+      "sha256": "7f1c7c809a475a6b2746daa3461fe470fbede4f711aae897b9f96361fdcd9d5f",
+      "note": "Archived scan",
+      "path": "dataset/exams/APSC-CCE-Mains/2022/papers/GS-II.pdf"
     },
     {
       "group": "apsc-mains",
@@ -756,9 +840,10 @@
       "cycle": "2022",
       "title": "General Studies III",
       "asset": "apsc-cce-mains-2022-gs-iii.pdf",
-      "bytes": 1787350,
-      "sha256": "eb2a49afc2d52990a4149a3992d7516174bc986229253979c12ebe5e4e786f11",
-      "note": "Archived scan"
+      "bytes": 1517527,
+      "sha256": "925dcf832177b2543fae53e1e56d5fb3c2a844409513281eef108a7a4da383d4",
+      "note": "Archived scan",
+      "path": "dataset/exams/APSC-CCE-Mains/2022/papers/GS-III.pdf"
     },
     {
       "group": "apsc-mains",
@@ -766,9 +851,10 @@
       "cycle": "2022",
       "title": "General Studies IV",
       "asset": "apsc-cce-mains-2022-gs-iv.pdf",
-      "bytes": 2623462,
-      "sha256": "293cbe25b9c3b77104bf4ae6db0f72369b1d24417e75504f4514fff9dd236372",
-      "note": "Archived scan"
+      "bytes": 2353479,
+      "sha256": "896b591ec64f9539845c5e7fc316cfcd276f2900e89da34e5816e8ef0f20ca98",
+      "note": "Archived scan",
+      "path": "dataset/exams/APSC-CCE-Mains/2022/papers/GS-IV.pdf"
     },
     {
       "group": "apsc-mains",
@@ -776,9 +862,10 @@
       "cycle": "2022",
       "title": "General Studies V",
       "asset": "apsc-cce-mains-2022-gs-v.pdf",
-      "bytes": 2100991,
-      "sha256": "461d3248b71486b8378459989ed6c4d519189009556c79d4bcf83f873c9f5464",
-      "note": "Archived scan"
+      "bytes": 1831153,
+      "sha256": "3540070966f59c68f7476de5c28e6668e23b56230940c8140b2cae2c250e08ca",
+      "note": "Archived scan",
+      "path": "dataset/exams/APSC-CCE-Mains/2022/papers/GS-V.pdf"
     },
     {
       "group": "apsc-posts",
@@ -786,8 +873,9 @@
       "cycle": "2025",
       "title": "Agriculture",
       "asset": "apsc-agricultural-development-officer-2025-exam-paper-ado-agri-advt-09-25.pdf",
-      "bytes": 1973428,
-      "sha256": "a099b4b0a65a32ef1594527a2d6c2dde9899493e52bb115b0d11498f29c0f2bf"
+      "bytes": 2008197,
+      "sha256": "cf27c649738a9684ac7a99f4455349a08f4121979e476da400e0c3b798cb051e",
+      "path": "dataset/exams/APSC-Agricultural-Development-Officer/2025/papers/Exam-Paper-ADO-Agri-ADVT-09-25.pdf"
     },
     {
       "group": "apsc-posts",
@@ -795,8 +883,9 @@
       "cycle": "2025",
       "title": "General Studies",
       "asset": "apsc-agricultural-development-officer-2025-exam-paper-ado-gs-advt-09-25.pdf",
-      "bytes": 4246148,
-      "sha256": "01888591977d590f847a33296cbd40401b6317a2970f35b4fb2b9b2dc02e4355"
+      "bytes": 4080769,
+      "sha256": "8db4a3aba81dd1d5390dace5232d40279239ea2eeb77f5cb7e700ec36f6da611",
+      "path": "dataset/exams/APSC-Agricultural-Development-Officer/2025/papers/Exam-Paper-ADO-GS-ADVT-09-25.pdf"
     },
     {
       "group": "apsc-posts",
@@ -804,8 +893,9 @@
       "cycle": "2025",
       "title": "General Studies",
       "asset": "apsc-assistant-director-cottage-industries-2025-gs-asst-dir-cottage-industries-06-2025.pdf",
-      "bytes": 2427654,
-      "sha256": "a7c6fd263a51ffec3bbb483ba0eaa024bbe2ca1b1e842cde535fd90072e2f337"
+      "bytes": 2467582,
+      "sha256": "b9d4bc59a3870783acbaf7f2e9b73ecd036ccc6cff08fb8b7d91f8524c5d5260",
+      "path": "dataset/exams/APSC-Assistant-Director-Cottage-Industries/2025/papers/GS-Asst-Dir-Cottage-Industries-06-2025.pdf"
     },
     {
       "group": "apsc-posts",
@@ -813,8 +903,9 @@
       "cycle": "2022",
       "title": "CIVIL ENGINEERING and GENERAL AWARENESS",
       "asset": "apsc-conservation-officer-2022-qp-conserv-officer-04-2022.pdf",
-      "bytes": 1969337,
-      "sha256": "010bbf26e7d410a8ab0d93d9110409bff44de457eb41e17df83e14baad8804b5"
+      "bytes": 2004057,
+      "sha256": "4a7358c4f14e3b2b808f031c4eb270920e0747dd412ac78dbef2b9fc4c60d8fe",
+      "path": "dataset/exams/APSC-Conservation-Officer/2022/papers/QP-Conserv-Officer-04-2022.pdf"
     },
     {
       "group": "apsc-posts",
@@ -822,8 +913,9 @@
       "cycle": "2023",
       "title": "General English",
       "asset": "apsc-cultural-development-officer-2023-cdo-english.pdf",
-      "bytes": 761520,
-      "sha256": "676f6e3b5c259db17489f33eca5810b4e3a10e27a70060e7c05b6a2722539853"
+      "bytes": 788377,
+      "sha256": "60aaa1e39588c256d25af54db2ecd21efe15f29cab4fec3167e47b78aa458a93",
+      "path": "dataset/exams/APSC-Cultural-Development-Officer/2023/papers/CDO-English.pdf"
     },
     {
       "group": "apsc-posts",
@@ -831,8 +923,9 @@
       "cycle": "2023",
       "title": "General Studies",
       "asset": "apsc-cultural-development-officer-2023-cdo-gs.pdf",
-      "bytes": 4215391,
-      "sha256": "36d365e52207da594b0e0b403048dac333efc0c4f6c219b3bd7b39dbb6116db6"
+      "bytes": 4250163,
+      "sha256": "edf8ab0bd0bf21dda5544974e4ec9d29e2864eaece7e042025376f9d656053f7",
+      "path": "dataset/exams/APSC-Cultural-Development-Officer/2023/papers/CDO-GS.pdf"
     },
     {
       "group": "apsc-posts",
@@ -840,8 +933,9 @@
       "cycle": "2023",
       "title": "Language Paper (Assamese/Bengali/Bodo)",
       "asset": "apsc-cultural-development-officer-2023-cdo-assa-ben-boro.pdf",
-      "bytes": 1342966,
-      "sha256": "9458b9c832e883c4d34d3a67abb0ed1ea0c12486fa69adf29c3baaecc366e311"
+      "bytes": 1371399,
+      "sha256": "d78884dc8e5674fde59fbee73ab225421c7c21432392b955d29a5571bd87fc57",
+      "path": "dataset/exams/APSC-Cultural-Development-Officer/2023/papers/CDO-Assa-Ben-Boro.pdf"
     },
     {
       "group": "apsc-posts",
@@ -849,8 +943,9 @@
       "cycle": "2025",
       "title": "General Studies",
       "asset": "apsc-district-museum-officer-2025-dmo-gs-question-paper-34-2025.pdf",
-      "bytes": 5985858,
-      "sha256": "d2377accc32c06b627e4b8249ea8c940b2e2f5596e1ea72dfb7e9e32432e2a64"
+      "bytes": 6030005,
+      "sha256": "61a64e108dd77d90a8099ef41e92a539b2d41ab3b3fe757aa9ded608a283637b",
+      "path": "dataset/exams/APSC-District-Museum-Officer/2025/papers/DMO-GS-Question-Paper-34-2025.pdf"
     },
     {
       "group": "apsc-posts",
@@ -858,8 +953,9 @@
       "cycle": "2024",
       "title": "General Studies",
       "asset": "apsc-enforcement-inspector-2024-ei-gs-t-tr-transport-deptt.pdf",
-      "bytes": 866315,
-      "sha256": "33814151aaf0bdcb0a32d79a6dd3ac9bfa1e96e02d82bcf5b7fcbe7cebf7a611"
+      "bytes": 905958,
+      "sha256": "1f53a3355ecad2d8ca00548e7946c0a4a631b40bfc8128b27af5e882bd744a81",
+      "path": "dataset/exams/APSC-Enforcement-Inspector/2024/papers/EI-GS-T-TR-Transport-Deptt.pdf"
     },
     {
       "group": "apsc-posts",
@@ -867,8 +963,9 @@
       "cycle": "2025",
       "title": "General Studies",
       "asset": "apsc-functional-manager-2025-func-mngr-question-paper-19-2025.pdf",
-      "bytes": 2602578,
-      "sha256": "c71fe51c6794ddacf065f9a1e961d9460e627667804f2ac926a2c0c183885c2c"
+      "bytes": 2649463,
+      "sha256": "837bb9505c798c0a5dadb5c32bbfdf58cf8cad9e3ac786d0c85626a6e4637228",
+      "path": "dataset/exams/APSC-Functional-Manager/2025/papers/Func-Mngr-Question-Paper-19-2025.pdf"
     },
     {
       "group": "apsc-posts",
@@ -876,8 +973,9 @@
       "cycle": "2024",
       "title": "General Studies",
       "asset": "apsc-inspector-of-factories-2024-gs-inspfac-01-2024.pdf",
-      "bytes": 3406476,
-      "sha256": "d9ac7a87d466de54401bf411035f341852d1d265b18ad08e9a7ad9affb18f986"
+      "bytes": 3246151,
+      "sha256": "77cf5080d80f7c14d53147ab3e5c07417ed9b36e9bbf7e8f20a3fd4e78a91c2d",
+      "path": "dataset/exams/APSC-Inspector-of-Factories/2024/papers/GS-INSPFAC-01-2024.pdf"
     },
     {
       "group": "apsc-posts",
@@ -885,8 +983,9 @@
       "cycle": "2025",
       "title": "General Science",
       "asset": "apsc-inspector-of-legal-metrology-2025-gscience-10-2025.pdf",
-      "bytes": 2660298,
-      "sha256": "ca093a036e049f55f23b863c685027f27e8477a7fc78fdb5d6f38dc78366f0f2"
+      "bytes": 2700226,
+      "sha256": "2103b2e42b5dbc38b64d0d074681a0669a50d1ce9c0b98cd8eb3bd34148d981c",
+      "path": "dataset/exams/APSC-Inspector-of-Legal-Metrology/2025/papers/GScience-10-2025.pdf"
     },
     {
       "group": "apsc-posts",
@@ -894,8 +993,9 @@
       "cycle": "2025",
       "title": "General Studies",
       "asset": "apsc-inspector-of-legal-metrology-2025-gstu-10-2025.pdf",
-      "bytes": 3656073,
-      "sha256": "57846d095bd645a7e9c8c341b53c1ed53f0b985c4553b7eb6568f0cb4cdbf57d"
+      "bytes": 3696001,
+      "sha256": "d084ca1d4b116a5bbef2435d9e31c319ae71db92260725ad82ad836a7e5d3c2b",
+      "path": "dataset/exams/APSC-Inspector-of-Legal-Metrology/2025/papers/GStu-10-2025.pdf"
     },
     {
       "group": "apsc-posts",
@@ -903,8 +1003,9 @@
       "cycle": "2025",
       "title": "General Studies",
       "asset": "apsc-inspector-of-schools-2025-inspt-of-schools-gs-07-2025.pdf",
-      "bytes": 5741817,
-      "sha256": "6c48a361b8601d2ecb07a94cef851b3688da963165a615121d1705a6b8d04843"
+      "bytes": 5781745,
+      "sha256": "48d969dafa1c23815150cced769db9bfbd7d737318c037bce527bd346a5946a2",
+      "path": "dataset/exams/APSC-Inspector-of-Schools/2025/papers/Inspt-of-Schools-GS-07-2025.pdf"
     },
     {
       "group": "apsc-posts",
@@ -912,8 +1013,9 @@
       "cycle": "2023",
       "title": "General Studies",
       "asset": "apsc-inspector-of-schools-2023-gs-32-2023-is-deeo.pdf",
-      "bytes": 4471531,
-      "sha256": "e8cbd3d4cec043dbfbd76cda9050cf98012912fe544a8a4d09ec269a918b2018"
+      "bytes": 4304798,
+      "sha256": "05d1cf045169badc3cb843d1c9c5728b5b9c19b665a1404307590db4a5be238a",
+      "path": "dataset/exams/APSC-Inspector-of-Schools/2023/papers/GS-32-2023-IS-DEEO.pdf"
     },
     {
       "group": "apsc-posts",
@@ -921,8 +1023,9 @@
       "cycle": "2025",
       "title": "General Studies",
       "asset": "apsc-junior-development-officer-2025-11-2025-jdo-qp.pdf",
-      "bytes": 5081862,
-      "sha256": "4c7af9f0fdd11390ac9e6806f5ba4c42700f331bc9baef881ef66fbe6468b781"
+      "bytes": 5125828,
+      "sha256": "3c3f31c30f3b2a00970e0a005522191c78d233a9e493c8f6305127c434b5d91e",
+      "path": "dataset/exams/APSC-Junior-Development-Officer/2025/papers/11-2025-jdo-qp.pdf"
     },
     {
       "group": "apsc-posts",
@@ -930,8 +1033,9 @@
       "cycle": "2023",
       "title": "General Studies",
       "asset": "apsc-junior-ipr-officer-2023-jrinfopr-19-2023.pdf",
-      "bytes": 5091032,
-      "sha256": "7692f64ccfe49834d92c47474417b0a6faa6b6bdb053f2c8276efcfc0e08ca03"
+      "bytes": 4901869,
+      "sha256": "fe27de5a372498b2da353fb836122b2088ed04a98c96d46fcbfdb537e09a6abc",
+      "path": "dataset/exams/APSC-Junior-IPR-Officer/2023/papers/JrInfoPR-19-2023.pdf"
     },
     {
       "group": "apsc-posts",
@@ -939,8 +1043,9 @@
       "cycle": "2024",
       "title": "General Studies",
       "asset": "apsc-law-assistant-2024-question-paper-ga-ii-lawassistt-3-2024.pdf",
-      "bytes": 3961411,
-      "sha256": "320f0c0102db1cfc797aca0e007b05f6a4b7c83aa1d7f6c1cb09796b72dd9187"
+      "bytes": 3689316,
+      "sha256": "83938cae2e3ccbff3eb15996a53047b63333d37a677c4f43a8d46b5e61d660f9",
+      "path": "dataset/exams/APSC-Law-Assistant/2024/papers/Question-Paper-GA-II-LawAssistt-3-2024.pdf"
     },
     {
       "group": "apsc-posts",
@@ -948,8 +1053,9 @@
       "cycle": "2024",
       "title": "Law",
       "asset": "apsc-law-assistant-2024-question-paper-law-i-3-2024.pdf",
-      "bytes": 3449998,
-      "sha256": "9188cc7f6eb694d10f3fc30c338bd5251e6ce18360793f22a12003fb0da03fa8"
+      "bytes": 3200565,
+      "sha256": "78d22345ec040409f2743cf2b12b348fa1eeafa9af676aab61f4235827fa9405",
+      "path": "dataset/exams/APSC-Law-Assistant/2024/papers/Question-Paper-Law-I-3-2024.pdf"
     },
     {
       "group": "apsc-posts",
@@ -957,8 +1063,9 @@
       "cycle": "2021",
       "title": "General Studies",
       "asset": "apsc-librarian-cum-archive-officer-2021-lib-arch-off-gs-infosc-13-2021.pdf",
-      "bytes": 4751406,
-      "sha256": "c109796c505ecdd4a013fd5497d64e202cfa2937eddb34abb6143df2f9811ae5"
+      "bytes": 4506482,
+      "sha256": "02d8fcce27c97052459cf2419e4f18932defe28cde147eaaf3b168f824b7dc1c",
+      "path": "dataset/exams/APSC-Librarian-cum-Archive-Officer/2021/papers/Lib-Arch-Off-GS-InfoSc-13-2021.pdf"
     },
     {
       "group": "apsc-posts",
@@ -966,8 +1073,9 @@
       "cycle": "2023",
       "title": "General Studies",
       "asset": "apsc-research-officer-rrsc-2023-res-office-09-2023.pdf",
-      "bytes": 2657565,
-      "sha256": "fea5ca82b50f0fb356583f9369a34338b10edd9ebd7be86cdf3c8a105bf1949e"
+      "bytes": 2537314,
+      "sha256": "4a90f14033725c8a1e8fd6dda82c0baaad46cd336d739166ea5febd0b04bbf20",
+      "path": "dataset/exams/APSC-Research-Officer-RRSC/2023/papers/Res-Office-09-2023.pdf"
     },
     {
       "group": "apsc-posts",
@@ -975,8 +1083,9 @@
       "cycle": "2023",
       "title": "General Studies",
       "asset": "apsc-senior-ipr-officer-2023-srinfopr-18-2023.pdf",
-      "bytes": 5767907,
-      "sha256": "dd524e12d701fa3e351f527bec3da1e11fb297c6c2bcfff87ddd6864b4861428"
+      "bytes": 5553882,
+      "sha256": "6f57157b365552e3e623518d3832b1745465ef6f6ed01c1baefc08c72a9373ba",
+      "path": "dataset/exams/APSC-Senior-IPR-Officer/2023/papers/SrInfoPR-18-2023.pdf"
     },
     {
       "group": "apsc-posts",
@@ -984,8 +1093,9 @@
       "cycle": "2024",
       "title": "General English",
       "asset": "apsc-tourism-development-officer-2024-geneng-tdo-05-2024.pdf",
-      "bytes": 812674,
-      "sha256": "5f52effb13903354a05debea371180f2ff90baa0971252af5f4a1ac758a7c26e"
+      "bytes": 800920,
+      "sha256": "140a27f22118dcc2d20bfde20fed18f3bc6b71c5103da2b9f31e7b42369623f3",
+      "path": "dataset/exams/APSC-Tourism-Development-Officer/2024/papers/GenEng-TDO-05-2024.pdf"
     },
     {
       "group": "apsc-posts",
@@ -993,8 +1103,9 @@
       "cycle": "2024",
       "title": "General Knowledge & Arithmetic",
       "asset": "apsc-tourism-development-officer-2024-gkamt-tdo-05-2024.pdf",
-      "bytes": 4625818,
-      "sha256": "fddc5669d61550a74c32528c7716c3bb21f54dadff8c54113c9c9da44eaf63ce"
+      "bytes": 4444190,
+      "sha256": "97ce1b7d6aed1907bdc1c60e4455fc843d14d16da093b6ebd92c3097e8ecbe31",
+      "path": "dataset/exams/APSC-Tourism-Development-Officer/2024/papers/GKAMT-TDO-05-2024.pdf"
     },
     {
       "group": "apsc-posts",
@@ -1002,8 +1113,9 @@
       "cycle": "2024",
       "title": "Veterinary Science",
       "asset": "apsc-veterinary-officer-2024-ah-vsc-bo-bvo-6-2024.pdf",
-      "bytes": 2971536,
-      "sha256": "4bd8d3cb49e67bdd405f4edd8262ab16dac3c82008ce1dfc5c0c059c6e37e709"
+      "bytes": 2837604,
+      "sha256": "5ff0704d7fda7a9752d4da0714c1514102b80cf3c110ac2aa34175d30a55e1a1",
+      "path": "dataset/exams/APSC-Veterinary-Officer/2024/papers/AH-Vsc-BO-BVO-6-2024.pdf"
     },
     {
       "group": "apsc-prelims",
@@ -1011,14 +1123,16 @@
       "cycle": "2025",
       "title": "GS I (General Studies)",
       "asset": "apsc-cce-prelims-2025-gs-i.pdf",
-      "bytes": 22738602,
-      "sha256": "32b48d9a490aa81672d6c733c1500f125d1903f412df1a528852dc9afc9ab87c",
+      "bytes": 22804651,
+      "sha256": "fb51ac53d46b203f618950323333b122a71b7267d9e6e82ad782b5238ed4a342",
       "practice": "apsc-cce-prelims-2025-gs-i-question-paper",
       "key": {
         "asset": "apsc-cce-prelims-2025-gs-i-answer-key.pdf",
-        "bytes": 1022613,
-        "sha256": "2f7c48f9f12b80f8d2e2cf236053c1822445000bbb32a787dd787bda19709fc5"
-      }
+        "bytes": 1050330,
+        "sha256": "3be3c5de7c23c0789a6d691ce2147f7ec39b30ee15d33bb902d88c947b92e1f2",
+        "path": "dataset/exams/APSC-CCE-Prelims/2025/answer_keys/GS-I_key.pdf"
+      },
+      "path": "dataset/exams/APSC-CCE-Prelims/2025/papers/GS-I.pdf"
     },
     {
       "group": "apsc-prelims",
@@ -1026,14 +1140,16 @@
       "cycle": "2025",
       "title": "Gs Ii (Csat)",
       "asset": "apsc-cce-prelims-2025-gs-ii.pdf",
-      "bytes": 14300096,
-      "sha256": "b5c29fe1216e4d1cb40a3386e16bc86c6adaf2c17bd3962d37a453df2e58601f",
+      "bytes": 14350650,
+      "sha256": "b96dbac7e75f3663009e276c4ed7eb3b7e5d000eae2c471b4c70462b2c69bace",
       "practice": "apsc-cce-prelims-2025-gs-ii-question-paper",
       "key": {
         "asset": "apsc-cce-prelims-2025-gs-ii-answer-key.pdf",
-        "bytes": 910463,
-        "sha256": "d6c7cb2c36a4bf750b659186c00fd9abf0089006df2624cdea223abab810bfd9"
-      }
+        "bytes": 938180,
+        "sha256": "f1a7b0579f8b76e80591691c340feb192918fd6c6e3b489a3cebaba7d05ef990",
+        "path": "dataset/exams/APSC-CCE-Prelims/2025/answer_keys/GS-II_key.pdf"
+      },
+      "path": "dataset/exams/APSC-CCE-Prelims/2025/papers/GS-II.pdf"
     },
     {
       "group": "apsc-prelims",
@@ -1041,14 +1157,16 @@
       "cycle": "2024",
       "title": "GS I (General Studies)",
       "asset": "apsc-cce-prelims-2024-gs-i.pdf",
-      "bytes": 3975339,
-      "sha256": "207a1e310081f136489505b8d29681ab31e5f9203592ebc726020d430785e87a",
+      "bytes": 4015267,
+      "sha256": "1b9bde6b80044779969acab22cca252ca4133ab4d70439dd99c0eee2112b0e94",
       "practice": "apsc-cce-prelims-2024-gs-i-question-paper",
       "key": {
         "asset": "apsc-cce-prelims-2024-gs-i-answer-key.pdf",
-        "bytes": 832476,
-        "sha256": "c990a65248c5c923a02b44deed6d1bb8729aab3dc6624c3febbbe2dad1520164"
-      }
+        "bytes": 859740,
+        "sha256": "a8b1b84c8ee1600b226aa5bc68d77acb4073e16798eeeccba61549f3ed7e13cf",
+        "path": "dataset/exams/APSC-CCE-Prelims/2024/answer_keys/GS-I_key.pdf"
+      },
+      "path": "dataset/exams/APSC-CCE-Prelims/2024/papers/GS-I.pdf"
     },
     {
       "group": "apsc-prelims",
@@ -1056,14 +1174,16 @@
       "cycle": "2024",
       "title": "Gs Ii (Csat)",
       "asset": "apsc-cce-prelims-2024-gs-ii.pdf",
-      "bytes": 3590895,
-      "sha256": "59427d62be42ea56f712dcef1101743a3000f120a5e866de0ed915dad0098ad5",
+      "bytes": 3636015,
+      "sha256": "f2df38184e92a032a5142a92914063544993b16086920f0d938cdb3f064ce02b",
       "practice": "apsc-cce-prelims-2024-gs-ii-question-paper",
       "key": {
         "asset": "apsc-cce-prelims-2024-gs-ii-answer-key.pdf",
-        "bytes": 754802,
-        "sha256": "9d2a91b4aa07a2d491510edb7f921baa4c2a0da168f7d2741fb7c57b8d67e713"
-      }
+        "bytes": 782066,
+        "sha256": "13630ed4589fe403eebd58d157d3f2b0637723acfe5c7d23b22f15a7d9e62a67",
+        "path": "dataset/exams/APSC-CCE-Prelims/2024/answer_keys/GS-II_key.pdf"
+      },
+      "path": "dataset/exams/APSC-CCE-Prelims/2024/papers/GS-II.pdf"
     },
     {
       "group": "apsc-prelims",
@@ -1071,14 +1191,16 @@
       "cycle": "2023",
       "title": "GS I (General Studies)",
       "asset": "apsc-cce-prelims-2023-gs-i.pdf",
-      "bytes": 5345732,
-      "sha256": "35d9c62a723862a38938692ac39150bfef1fd8ca157ba75fbbf0b07109281666",
+      "bytes": 5388256,
+      "sha256": "44effd3856f9cd600716cac893056f695b846be9af80df2fd36313090394f1fe",
       "practice": "apsc-cce-prelims-2023-gs-i-question-paper",
       "key": {
         "asset": "apsc-cce-prelims-2023-gs-i-answer-key.pdf",
-        "bytes": 885783,
-        "sha256": "08de7f79acdaafe9baf764b29971d7739fb71cb1047ce9886eb84030a11c086e"
-      }
+        "bytes": 913047,
+        "sha256": "de44980ce17ebf9d6fb69ad36b9eb59f4383b34943af9ba63e8aaedeea27b6fe",
+        "path": "dataset/exams/APSC-CCE-Prelims/2023/answer_keys/GS-I_key.pdf"
+      },
+      "path": "dataset/exams/APSC-CCE-Prelims/2023/papers/GS-I.pdf"
     },
     {
       "group": "apsc-prelims",
@@ -1086,14 +1208,16 @@
       "cycle": "2023",
       "title": "Gs Ii (Csat)",
       "asset": "apsc-cce-prelims-2023-gs-ii.pdf",
-      "bytes": 4190789,
-      "sha256": "071eb11749c4f37bc82e3a508f0322d65ba9635c7d7c473808e385523cd49745",
+      "bytes": 4233313,
+      "sha256": "eef6e88f04487f36693a044b90ce00135e212a4ecabe6026f15fda559dbc2851",
       "practice": "apsc-cce-prelims-2023-gs-ii-question-paper",
       "key": {
         "asset": "apsc-cce-prelims-2023-gs-ii-answer-key.pdf",
-        "bytes": 776397,
-        "sha256": "27bae39f65585214460b28a2797799d77d7c17884866946d6a42920ce17d5646"
-      }
+        "bytes": 803661,
+        "sha256": "e3db3b447b75c6ddd5ca80751a6fa8e65bcd7dca2d016cb31cd54cc10b5ff9f0",
+        "path": "dataset/exams/APSC-CCE-Prelims/2023/answer_keys/GS-II_key.pdf"
+      },
+      "path": "dataset/exams/APSC-CCE-Prelims/2023/papers/GS-II.pdf"
     },
     {
       "group": "apsc-prelims",
@@ -1101,9 +1225,10 @@
       "cycle": "2022",
       "title": "GS I (General Studies)",
       "asset": "apsc-cce-prelims-2022-gs-i.pdf",
-      "bytes": 5749618,
-      "sha256": "896a3da6018941374b59c9a26e6286a5f20b3e55fcd11d78cc4478f9bd0ef827",
-      "note": "Archived scan"
+      "bytes": 5474335,
+      "sha256": "c3c3e67483aa1eba64d48c799fb669ced1a315ec1e737892ca73080f6559ce61",
+      "note": "Archived scan",
+      "path": "dataset/exams/APSC-CCE-Prelims/2022/papers/GS-I.pdf"
     },
     {
       "group": "apsc-prelims",
@@ -1111,9 +1236,10 @@
       "cycle": "2022",
       "title": "Gs Ii (Csat)",
       "asset": "apsc-cce-prelims-2022-gs-ii.pdf",
-      "bytes": 6586905,
-      "sha256": "6c0c826f514f36a76c78834d5bc15cd07527df84d5efd5e30c819efb2de022b7",
-      "note": "Archived scan"
+      "bytes": 6310143,
+      "sha256": "09930d542b313c9f8dd380550199da9356dcbf3afb641bc83df14da3a7118702",
+      "note": "Archived scan",
+      "path": "dataset/exams/APSC-CCE-Prelims/2022/papers/GS-II.pdf"
     },
     {
       "group": "apsc-prelims",
@@ -1121,9 +1247,10 @@
       "cycle": "2020",
       "title": "GS I (General Studies)",
       "asset": "apsc-cce-prelims-2020-gs-i.pdf",
-      "bytes": 3357850,
-      "sha256": "2b9566e4b78d924c044dafe2df33aab165e2e863cc81ba675e6e1e624901eb4e",
-      "note": "Archived scan"
+      "bytes": 3092602,
+      "sha256": "e0bdb649c4c76ef3410c3571e09f7fb10bf11267ec91bd62fa33fd5091752235",
+      "note": "Archived scan",
+      "path": "dataset/exams/APSC-CCE-Prelims/2020/papers/GS-I.pdf"
     },
     {
       "group": "apsc-prelims",
@@ -1131,9 +1258,10 @@
       "cycle": "2020",
       "title": "Gs Ii (Csat)",
       "asset": "apsc-cce-prelims-2020-gs-ii.pdf",
-      "bytes": 5773025,
-      "sha256": "a46d73242ca349e68f029a5e354a780762cf0d0f4aee156229192939598cecb1",
-      "note": "Archived scan"
+      "bytes": 5510101,
+      "sha256": "4a8b9782b72fb94ccaf02c1b16be084f27b9296a0c2fbce0cce78b11be557871",
+      "note": "Archived scan",
+      "path": "dataset/exams/APSC-CCE-Prelims/2020/papers/GS-II.pdf"
     },
     {
       "group": "apsc-prelims",
@@ -1141,9 +1269,10 @@
       "cycle": "2018",
       "title": "General Studies",
       "asset": "apsc-cce-prelims-2018-gs.pdf",
-      "bytes": 3182962,
-      "sha256": "f855b774a16e6d6020fde603d3b76635cc0fb5fef9ce8b2e501b0005947710aa",
-      "note": "Archived scan"
+      "bytes": 3087527,
+      "sha256": "7a4b139b441c661b129b40a4aed7d95d09237bc790113677839813e284b6cb0d",
+      "note": "Archived scan",
+      "path": "dataset/exams/APSC-CCE-Prelims/2018/papers/GS.pdf"
     },
     {
       "group": "apsc-prelims",
@@ -1151,9 +1280,10 @@
       "cycle": "2016",
       "title": "General Studies",
       "asset": "apsc-cce-prelims-2016-gs.pdf",
-      "bytes": 2795773,
-      "sha256": "5b5c2f354628df0d479e7b0583f29aaaecea6a2d42c74b14fe22421ff522bbf7",
-      "note": "Archived scan"
+      "bytes": 2529402,
+      "sha256": "43c87609750fa78adc43a868442f9161b89a92d73a86b051508713c4393fe049",
+      "note": "Archived scan",
+      "path": "dataset/exams/APSC-CCE-Prelims/2016/papers/GS.pdf"
     },
     {
       "group": "apsc-prelims",
@@ -1161,9 +1291,10 @@
       "cycle": "2015",
       "title": "General Studies",
       "asset": "apsc-cce-prelims-2015-gs.pdf",
-      "bytes": 3123679,
-      "sha256": "2f192d79d5752ce44928c23b016fd5d3099dc8f655b7d171aeb208f56f940114",
-      "note": "Archived scan"
+      "bytes": 3147044,
+      "sha256": "b32b7d161577b2eec4a3b1ae1de10a4d6e2704575d85116bd6473790f228a19c",
+      "note": "Archived scan",
+      "path": "dataset/exams/APSC-CCE-Prelims/2015/papers/GS.pdf"
     },
     {
       "group": "apsc-statistics",
@@ -1171,8 +1302,9 @@
       "cycle": "2022",
       "title": "Economics",
       "asset": "apsc-assistant-research-officer-2022-aro-eco-252022.pdf",
-      "bytes": 2164643,
-      "sha256": "8c2af973730c73306652e4aaaa4cadcd17c4bd097e2b72ea263701ac04ceb8a3"
+      "bytes": 2201975,
+      "sha256": "11957e211ec2d60e5b4a368fb86452e019143f08a0b3aeecea06c51322b5e169",
+      "path": "dataset/exams/APSC-Assistant-Research-Officer/2022/papers/ARO-ECO-252022.pdf"
     },
     {
       "group": "apsc-statistics",
@@ -1180,8 +1312,9 @@
       "cycle": "2022",
       "title": "General Studies",
       "asset": "apsc-assistant-research-officer-2022-aro-gs-252022.pdf",
-      "bytes": 3193031,
-      "sha256": "2ecf481dc28487eb323a25d2e513481eb00525e70cd4bd6d5b74b9c9d8253a65"
+      "bytes": 3230363,
+      "sha256": "1ff6899c232dd5898b17329608b6df86b6008cf7238f61199aa2b3d8f60cbba4",
+      "path": "dataset/exams/APSC-Assistant-Research-Officer/2022/papers/ARO-GS-252022.pdf"
     },
     {
       "group": "apsc-statistics",
@@ -1189,8 +1322,9 @@
       "cycle": "2022",
       "title": "Mathematics",
       "asset": "apsc-assistant-research-officer-2022-aro-maths-252022.pdf",
-      "bytes": 1932009,
-      "sha256": "b83819e34323cc596f02e1a176140f765658a6016d55a4cb6dd9a6a6e1164d77"
+      "bytes": 1969341,
+      "sha256": "c107c11ca781ab5501544d2ab86dba93be4f983b456e188658c56c390eb86fc4",
+      "path": "dataset/exams/APSC-Assistant-Research-Officer/2022/papers/ARO-MATHS-252022.pdf"
     },
     {
       "group": "apsc-statistics",
@@ -1198,8 +1332,9 @@
       "cycle": "2022",
       "title": "Statistics",
       "asset": "apsc-assistant-research-officer-2022-aro-stats-252022.pdf",
-      "bytes": 1977454,
-      "sha256": "f60984bb0df14a2f7e70c58a6f7be0a28486dfd7cc1e783403908ef21df51ffc"
+      "bytes": 2012174,
+      "sha256": "6edbbda8207f9bf63d9338fd35cc577316c27b1a1c177d4436f1d0afef329ff4",
+      "path": "dataset/exams/APSC-Assistant-Research-Officer/2022/papers/ARO-STATS-252022.pdf"
     },
     {
       "group": "apsc-statistics",
@@ -1207,8 +1342,9 @@
       "cycle": "2025",
       "title": "Economics",
       "asset": "apsc-inspector-of-statistics-2025-qp-insp-stat-eco-03-2025.pdf",
-      "bytes": 416539,
-      "sha256": "d04f507b954241e32519f6fe771fbbfd1f58a4630e3d19e0d1ed5f0431e5e6d7"
+      "bytes": 444018,
+      "sha256": "0cbc76e50854032bf8aaaad1f4d439eeda8b240684ddf91b4ae67f80f477f946",
+      "path": "dataset/exams/APSC-Inspector-of-Statistics/2025/papers/QP-Insp-Stat-Eco-03-2025.pdf"
     },
     {
       "group": "apsc-statistics",
@@ -1216,8 +1352,9 @@
       "cycle": "2025",
       "title": "English",
       "asset": "apsc-inspector-of-statistics-2025-qp-insp-stat-eng-03-2025.pdf",
-      "bytes": 760016,
-      "sha256": "d841bb6fc7ab0c66380cf734126b18d22f185faf7cbd7def85f0867183090cb5"
+      "bytes": 789063,
+      "sha256": "0b01a1e7fa122c2c8a23b54bd2772c81c57e2bb39985d56c7376ea7569561dfb",
+      "path": "dataset/exams/APSC-Inspector-of-Statistics/2025/papers/QP-Insp-Stat-Eng-03-2025.pdf"
     },
     {
       "group": "apsc-statistics",
@@ -1225,8 +1362,9 @@
       "cycle": "2025",
       "title": "General Studies",
       "asset": "apsc-inspector-of-statistics-2025-qp-insp-stat-gk-03-2025.pdf",
-      "bytes": 2767145,
-      "sha256": "3bd673962b7e1e76c0bd9be3bb4b9516520391fba5ada73dc3790c00580d2f8d"
+      "bytes": 2809774,
+      "sha256": "f7bc04f35a42a4a0276ce9060122cba7fbbeca853f92e36c4b75411f88b01683",
+      "path": "dataset/exams/APSC-Inspector-of-Statistics/2025/papers/QP-Insp-Stat-GK-03-2025.pdf"
     },
     {
       "group": "apsc-statistics",
@@ -1234,8 +1372,9 @@
       "cycle": "2025",
       "title": "Mathematics",
       "asset": "apsc-inspector-of-statistics-2025-qp-insp-stat-math-03-2025.pdf",
-      "bytes": 745660,
-      "sha256": "834abf83cb0c72d9c20ee946cb5c16b956444ebcd68458ea51dc44e96a330b5e"
+      "bytes": 776534,
+      "sha256": "1c686c1dbbfc69c8d1746198260aeb272a26723ce712208ba44f381b55bb5525",
+      "path": "dataset/exams/APSC-Inspector-of-Statistics/2025/papers/QP-Insp-Stat-Math-03-2025.pdf"
     },
     {
       "group": "apsc-statistics",
@@ -1243,8 +1382,9 @@
       "cycle": "2025",
       "title": "Statistics",
       "asset": "apsc-inspector-of-statistics-2025-qp-insp-stat-stats-03-2025.pdf",
-      "bytes": 816622,
-      "sha256": "45d1beffd74de20908374b252eb6cd09ad299ce54070932577407ae11de8668b"
+      "bytes": 847404,
+      "sha256": "eb5b3ba85421b4edfa686b70c22b13e8ea60a1cfc684d246590b83747d257183",
+      "path": "dataset/exams/APSC-Inspector-of-Statistics/2025/papers/QP-Insp-Stat-Stats-03-2025.pdf"
     },
     {
       "group": "apsc-statistics",
@@ -1252,8 +1392,9 @@
       "cycle": "2023",
       "title": "Economics",
       "asset": "apsc-inspector-of-statistics-2023-economics-advt-04-2023.pdf",
-      "bytes": 841173,
-      "sha256": "7897dcb839a8ad88be613e2f91a0cb8aa954494a184e9b570fdf0843a37b042d"
+      "bytes": 851935,
+      "sha256": "742352850d7672aaff5621494b57fe7e4ac6f27ff3a43c90ac8ac6511a03d554",
+      "path": "dataset/exams/APSC-Inspector-of-Statistics/2023/papers/Economics-Advt-04-2023.pdf"
     },
     {
       "group": "apsc-statistics",
@@ -1261,8 +1402,9 @@
       "cycle": "2023",
       "title": "General English",
       "asset": "apsc-inspector-of-statistics-2023-english-advt-04-2023.pdf",
-      "bytes": 1710995,
-      "sha256": "cac97d6a0281e491a66bc0b60626eda1abd99147d21db69446c1b7d99a23debf"
+      "bytes": 1701314,
+      "sha256": "2a6cf28d10be71fd57b7c2496bd2ce5a7c04fd5e2b7b9e491b17de128a11080d",
+      "path": "dataset/exams/APSC-Inspector-of-Statistics/2023/papers/English-Advt-04-2023.pdf"
     },
     {
       "group": "apsc-statistics",
@@ -1270,8 +1412,9 @@
       "cycle": "2023",
       "title": "General Studies",
       "asset": "apsc-inspector-of-statistics-2023-insp-stat-gk-04-2023.pdf",
-      "bytes": 3364240,
-      "sha256": "33f1370d1e5feb4a8c8583937d16eadd9f740385018c11c5e707a8c22ee0d8db"
+      "bytes": 3400274,
+      "sha256": "add54565d536b598c3bb87ab5c542c9f37e8ba8584e2f69df1c0f7e0e6aa4ce4",
+      "path": "dataset/exams/APSC-Inspector-of-Statistics/2023/papers/Insp-Stat-GK-04-2023.pdf"
     },
     {
       "group": "apsc-statistics",
@@ -1279,8 +1422,9 @@
       "cycle": "2023",
       "title": "Mathematics",
       "asset": "apsc-inspector-of-statistics-2023-mathematics-advt-04-2023.pdf",
-      "bytes": 1128730,
-      "sha256": "13ce56dbc7fd2740468b7960980e8d4dff30a8918744d3d73178ae03b153a724"
+      "bytes": 1128524,
+      "sha256": "c906db1af61d0fec8cd4056e5fa1a42a2d6290dd58c008cae7a4fadadf915b6c",
+      "path": "dataset/exams/APSC-Inspector-of-Statistics/2023/papers/Mathematics-Advt-04-2023.pdf"
     },
     {
       "group": "apsc-statistics",
@@ -1288,8 +1432,9 @@
       "cycle": "2023",
       "title": "Statistics",
       "asset": "apsc-inspector-of-statistics-2023-statistics-advt-04-2023.pdf",
-      "bytes": 2458321,
-      "sha256": "68a6f0238d56e698fec9cbe107adf2ffc6b05a887e87cb87f443d6dbebef1565"
+      "bytes": 2438889,
+      "sha256": "d69e8a262f93e797b55e76a3c1fca07057afe09de52e6e31407cc69b68888882",
+      "path": "dataset/exams/APSC-Inspector-of-Statistics/2023/papers/Statistics-Advt-04-2023.pdf"
     },
     {
       "group": "apsc-statistics",
@@ -1297,8 +1442,9 @@
       "cycle": "2024",
       "title": "General Studies",
       "asset": "apsc-research-assistant-economic-affairs-2024-gs-compapp-ra-09-2024.pdf",
-      "bytes": 4782421,
-      "sha256": "445e9def5b3b333931d06c90e8e1e30c00a0a3d8f02fbb948f38c1396f38f421"
+      "bytes": 4558282,
+      "sha256": "ffdf526e4841466cf49e395a4fb5a251cd4ae389f8204ff76ed7536a1c8577eb",
+      "path": "dataset/exams/APSC-Research-Assistant-Economic-Affairs/2024/papers/GS-CompApp-RA-09-2024.pdf"
     },
     {
       "group": "apsc-statistics",
@@ -1306,8 +1452,9 @@
       "cycle": "2025",
       "title": "General/Financial Awareness, English, Quantitative Aptitude and Reasoning",
       "asset": "apsc-research-assistant-finance-2025-ra-finance-budget-question-paper-28-2025.pdf",
-      "bytes": 9971043,
-      "sha256": "e560a9b151532cd251cc1d95b53d6547c4113854e943d6b5d33e80cd0d7b392f"
+      "bytes": 10014931,
+      "sha256": "208ea86964d9617dd54abc02e558bc26d729b9f7670468ecaff91350dd28beb2",
+      "path": "dataset/exams/APSC-Research-Assistant-Finance/2025/papers/RA-Finance-Budget-Question-Paper-28-2025.pdf"
     },
     {
       "group": "assam-forest",
@@ -1315,8 +1462,9 @@
       "cycle": "2025",
       "title": "Agriculture",
       "asset": "apsc-forest-ranger-2025-forest-ranger-agriculture-qp-22-2025.pdf",
-      "bytes": 6709127,
-      "sha256": "194d7660353b69cc9965ba187d14c5fe59c1b35780a5830f3d78b30100ff5e3f"
+      "bytes": 6747722,
+      "sha256": "a21a8e4925981ca2973709fb6a8b7ec68886fa6077a8adec8a1d5d860be62815",
+      "path": "dataset/exams/APSC-Forest-Ranger/2025/papers/Forest-Ranger-Agriculture-QP-22-2025.pdf"
     },
     {
       "group": "assam-forest",
@@ -1324,8 +1472,9 @@
       "cycle": "2025",
       "title": "Botany",
       "asset": "apsc-forest-ranger-2025-forest-ranger-botany-qp-22-2025.pdf",
-      "bytes": 7383341,
-      "sha256": "75e4545d16cbe546412c8ea019fe820319a900037319a27612b556dffcc42c6f"
+      "bytes": 7421409,
+      "sha256": "576aa3a20fc69da9a2a53e8039132ef599eaece4fb70a1c1ba09dd3bbf533f2c",
+      "path": "dataset/exams/APSC-Forest-Ranger/2025/papers/Forest-Ranger-Botany-QP-22-2025.pdf"
     },
     {
       "group": "assam-forest",
@@ -1333,8 +1482,9 @@
       "cycle": "2025",
       "title": "Chemistry",
       "asset": "apsc-forest-ranger-2025-forest-ranger-chemistry-qp-22-2025.pdf",
-      "bytes": 7649410,
-      "sha256": "1b8c0fc1b4019022ea97576c4bd039f6c65ef106bf4de4ca0c83c8dba9fdbf7f"
+      "bytes": 7690533,
+      "sha256": "6d1dad78beb38176610378a6e34578a2a6b37deaa1c7337ec48fca9c223a85be",
+      "path": "dataset/exams/APSC-Forest-Ranger/2025/papers/Forest-Ranger-Chemistry-QP-22-2025.pdf"
     },
     {
       "group": "assam-forest",
@@ -1342,8 +1492,9 @@
       "cycle": "2025",
       "title": "Computer Application",
       "asset": "apsc-forest-ranger-2025-forest-ranger-comp-app-sci-qp-22-2025.pdf",
-      "bytes": 5838875,
-      "sha256": "d3b64772af42274e1a470520815dfd340d594ad99694c26b10f0ce3a1e94a88a"
+      "bytes": 5876653,
+      "sha256": "5f368edf511daf182aabad3fd5666a7715c6ab27663e86900a78f17869eb058c",
+      "path": "dataset/exams/APSC-Forest-Ranger/2025/papers/Forest-Ranger-Comp-App-Sci-QP-22-2025.pdf"
     },
     {
       "group": "assam-forest",
@@ -1351,8 +1502,9 @@
       "cycle": "2025",
       "title": "Environmental Science",
       "asset": "apsc-forest-ranger-2025-forest-ranger-env-sci-qp-22-2025.pdf",
-      "bytes": 6032368,
-      "sha256": "db7bdbafdbb42dc368e5a1ab8f83bb6bab79f2c83a34a5509d05571313109124"
+      "bytes": 6069602,
+      "sha256": "f49be80e15ebb905e21bb298fd73fa4a246ec53303b89b5cc6465d7e08d2f5f3",
+      "path": "dataset/exams/APSC-Forest-Ranger/2025/papers/Forest-Ranger-Env-Sci-QP-22-2025.pdf"
     },
     {
       "group": "assam-forest",
@@ -1360,8 +1512,9 @@
       "cycle": "2025",
       "title": "Forestry",
       "asset": "apsc-forest-ranger-2025-forest-ranger-forestry-qp-22-2025.pdf",
-      "bytes": 5787126,
-      "sha256": "11e2c31da39aef1af75379232afbd3f6599adfe7e088cc1c06dd649d095fef51"
+      "bytes": 5825211,
+      "sha256": "63308d7f007a1c393f5f91faeaa0b4ed64a6df4c873875e7a818f218c829d51e",
+      "path": "dataset/exams/APSC-Forest-Ranger/2025/papers/Forest-Ranger-Forestry-QP-22-2025.pdf"
     },
     {
       "group": "assam-forest",
@@ -1369,8 +1522,9 @@
       "cycle": "2025",
       "title": "General English",
       "asset": "apsc-forest-ranger-2025-forest-ranger-english-qp-22-2025.pdf",
-      "bytes": 2073494,
-      "sha256": "a0d3ed51b413b70d9cc8408d574c77782c77130c23cc8d2711fd8cb73d5c5a25"
+      "bytes": 2104900,
+      "sha256": "0153cc5326f4a6dce97f9bce3f5edcb817268ac98513379a7b6d47dca0908c8a",
+      "path": "dataset/exams/APSC-Forest-Ranger/2025/papers/Forest-Ranger-English-QP-22-2025.pdf"
     },
     {
       "group": "assam-forest",
@@ -1378,8 +1532,9 @@
       "cycle": "2025",
       "title": "General Studies",
       "asset": "apsc-forest-ranger-2025-forest-ranger-gk-qp-22-2025.pdf",
-      "bytes": 7703737,
-      "sha256": "9232134d16ea45e00d0ba87f8dea0ae2355f67fe283c34160c9b7ac95e453fdd"
+      "bytes": 7741304,
+      "sha256": "1de9b3e40a73fcae602000ab90ec5479744c0d2c2f232e0c4616e233ef7681a5",
+      "path": "dataset/exams/APSC-Forest-Ranger/2025/papers/Forest-Ranger-GK-QP-22-2025.pdf"
     },
     {
       "group": "assam-forest",
@@ -1387,8 +1542,9 @@
       "cycle": "2025",
       "title": "Geology",
       "asset": "apsc-forest-ranger-2025-forest-ranger-geology-qp-22-2025.pdf",
-      "bytes": 4515142,
-      "sha256": "ecdbe051d582a4ba92c08867ce6eb41e02b93eb9d15bd7aee09561479485274c"
+      "bytes": 4553373,
+      "sha256": "a66cd0e216052e47d3fcc80119e6657ec243bd04e033deb2ae10789b9f13014d",
+      "path": "dataset/exams/APSC-Forest-Ranger/2025/papers/Forest-Ranger-Geology-QP-22-2025.pdf"
     },
     {
       "group": "assam-forest",
@@ -1396,8 +1552,9 @@
       "cycle": "2025",
       "title": "Horticulture",
       "asset": "apsc-forest-ranger-2025-forest-ranger-horti-qp-22-2025.pdf",
-      "bytes": 3508590,
-      "sha256": "f01e1431588ef8b491f9e06d8992700be6573e085de8ba20c7664cef45cff9be"
+      "bytes": 3547010,
+      "sha256": "82ab03d1f5af19af0bc838ccc463718f4f2af19aba93189895e2a159fa98a88e",
+      "path": "dataset/exams/APSC-Forest-Ranger/2025/papers/Forest-Ranger-Horti-QP-22-2025.pdf"
     },
     {
       "group": "assam-forest",
@@ -1405,8 +1562,9 @@
       "cycle": "2025",
       "title": "Mathematics",
       "asset": "apsc-forest-ranger-2025-forest-ranger-mathematics-qp-22-2025.pdf",
-      "bytes": 7108485,
-      "sha256": "52ac8bffc32bf711b88b61090227471ee00b9635b9ad42b950d51df251242121"
+      "bytes": 7145844,
+      "sha256": "1f9155ed7f1b0d690840b8fd43dc97f7a59971b9ec1eda40b9be4102477000d3",
+      "path": "dataset/exams/APSC-Forest-Ranger/2025/papers/Forest-Ranger-Mathematics-QP-22-2025.pdf"
     },
     {
       "group": "assam-forest",
@@ -1414,8 +1572,9 @@
       "cycle": "2025",
       "title": "Physics",
       "asset": "apsc-forest-ranger-2025-forest-ranger-physics-qp-22-2025.pdf",
-      "bytes": 7231659,
-      "sha256": "0dc5defc81b044695fdcc42e98a42ab07a9d415716051df77e564d461edf9b53"
+      "bytes": 7269447,
+      "sha256": "acefd49c8571012cce49869a18d0f30ff56c9404e69fb9bd77dbadb61d574d5f",
+      "path": "dataset/exams/APSC-Forest-Ranger/2025/papers/Forest-Ranger-Physics-QP-22-2025.pdf"
     },
     {
       "group": "assam-forest",
@@ -1423,8 +1582,9 @@
       "cycle": "2025",
       "title": "Statistics",
       "asset": "apsc-forest-ranger-2025-forest-ranger-statistics-qp-22-2025.pdf",
-      "bytes": 5745914,
-      "sha256": "c8a57c28c1232692fb362c7d6d348c500dd9b67aad8e785702b1bad79eb25bfa"
+      "bytes": 5787643,
+      "sha256": "c46d7d4ce355a9d3a792d4b70ecae89ef163b566001d35d43dba56aa03c6d087",
+      "path": "dataset/exams/APSC-Forest-Ranger/2025/papers/Forest-Ranger-Statistics-QP-22-2025.pdf"
     },
     {
       "group": "assam-forest",
@@ -1432,8 +1592,9 @@
       "cycle": "2025",
       "title": "Veterinary Science",
       "asset": "apsc-forest-ranger-2025-forest-ranger-vet-sci-qp-22-2025.pdf",
-      "bytes": 3389112,
-      "sha256": "f3769373f592e4dc9c517735acf584995d70d9e6f943974206612954468ecf00"
+      "bytes": 3426392,
+      "sha256": "2d2dc364087460d417200e4b1d1ee3aa367b1d931907135af0d30d2174a32644",
+      "path": "dataset/exams/APSC-Forest-Ranger/2025/papers/Forest-Ranger-Vet-Sci-QP-22-2025.pdf"
     },
     {
       "group": "assam-forest",
@@ -1441,8 +1602,9 @@
       "cycle": "2025",
       "title": "Zoology",
       "asset": "apsc-forest-ranger-2025-forest-ranger-zoology-qp-22-2025.pdf",
-      "bytes": 7085822,
-      "sha256": "c7c96ec217e8c2428eb0c7e573300c97e55cc9f5862434047cec1fc0531204d3"
+      "bytes": 7124217,
+      "sha256": "94a297efeac2c89b82bccfb56743926271e1ac309b49d50f05c150ad241f4e0b",
+      "path": "dataset/exams/APSC-Forest-Ranger/2025/papers/Forest-Ranger-Zoology-QP-22-2025.pdf"
     },
     {
       "group": "assam-forest",
@@ -1450,8 +1612,9 @@
       "cycle": "2025",
       "title": "Agriculture",
       "asset": "apsc-soil-conservation-ranger-2025-25-2025-scr-qp-agri.pdf",
-      "bytes": 2545604,
-      "sha256": "ce3dbc4fd5bc7febc8882aee5a33854e461e6e50f80505bc4a1f37471bca8064"
+      "bytes": 2581966,
+      "sha256": "3e44e383fdd692946e75397cae7ce2ece85991e0d9b674bd80f5cec83cf1f7ee",
+      "path": "dataset/exams/APSC-Soil-Conservation-Ranger/2025/papers/25-2025-SCR-QP-AGRI.pdf"
     },
     {
       "group": "assam-forest",
@@ -1459,8 +1622,9 @@
       "cycle": "2025",
       "title": "Botany",
       "asset": "apsc-soil-conservation-ranger-2025-25-2025-scr-qp-botany.pdf",
-      "bytes": 6873042,
-      "sha256": "14579192fbbe3bb13f7e726d8030981bf8d734b21e026f85e0d52b6854bc46b9"
+      "bytes": 6909911,
+      "sha256": "df9ec7f249b16fbb0c2d098e43deea41c92ba06ddca197990453d159c98fdcec",
+      "path": "dataset/exams/APSC-Soil-Conservation-Ranger/2025/papers/25-2025-SCR-QP-Botany.pdf"
     },
     {
       "group": "assam-forest",
@@ -1468,8 +1632,9 @@
       "cycle": "2025",
       "title": "Chemistry",
       "asset": "apsc-soil-conservation-ranger-2025-chemistry-pyq-soil-con-rngr.pdf",
-      "bytes": 7203480,
-      "sha256": "74812f1784d3021248811829ef9cbe6a9acf33a8cf06e83b32b4d2ada2f08f93"
+      "bytes": 7241650,
+      "sha256": "40d91cee06b944d9deacb19c5708caeb9d6445170f5b79abbd4e2bb05bd211bf",
+      "path": "dataset/exams/APSC-Soil-Conservation-Ranger/2025/papers/Chemistry-PYQ-Soil-Con-Rngr.pdf"
     },
     {
       "group": "assam-forest",
@@ -1477,8 +1642,9 @@
       "cycle": "2025",
       "title": "Environmental Science",
       "asset": "apsc-soil-conservation-ranger-2025-environmental-sc-pyq.pdf",
-      "bytes": 7339663,
-      "sha256": "d3d9809e81065e17ab207ae55817635a51b105911bba054e4bbf3350611c0b81"
+      "bytes": 7377272,
+      "sha256": "80820d9bd63f520c150f2b7452e8260866f9349dbe296b0a697304eedfc56c12",
+      "path": "dataset/exams/APSC-Soil-Conservation-Ranger/2025/papers/Environmental-Sc-PYQ.pdf"
     },
     {
       "group": "assam-forest",
@@ -1486,8 +1652,9 @@
       "cycle": "2025",
       "title": "Forestry",
       "asset": "apsc-soil-conservation-ranger-2025-forestry-pyq-soil-con-rngr.pdf",
-      "bytes": 6907570,
-      "sha256": "f2c19fe149c9f6caa91b40ace853196561c0985fafde175b0ef174cf864b5c3f"
+      "bytes": 6945800,
+      "sha256": "8dd93eb0aa9fc9ad2fe8feca12e88807f9981c3d405875bc13f4c0df631fb817",
+      "path": "dataset/exams/APSC-Soil-Conservation-Ranger/2025/papers/Forestry-PYQ-Soil-Con-Rngr.pdf"
     },
     {
       "group": "assam-forest",
@@ -1495,8 +1662,9 @@
       "cycle": "2025",
       "title": "General English",
       "asset": "apsc-soil-conservation-ranger-2025-25-2025-scr-qp-eng.pdf",
-      "bytes": 2530320,
-      "sha256": "9cf8628f6cbcf960938385ae4a596dbf9d4788b0d3fb8884e68540dc685b0c24"
+      "bytes": 2563211,
+      "sha256": "436af964ac934d46ca243c888fe9a2d9147fb995d3fcd1ee7b8a749beb68cb0c",
+      "path": "dataset/exams/APSC-Soil-Conservation-Ranger/2025/papers/25-2025-SCR-QP-ENG.pdf"
     },
     {
       "group": "assam-forest",
@@ -1504,8 +1672,9 @@
       "cycle": "2025",
       "title": "General Studies",
       "asset": "apsc-soil-conservation-ranger-2025-25-2025-scr-qp-gk.pdf",
-      "bytes": 3725515,
-      "sha256": "164685d6cad02a5f43fd022e85ddcbf28be56d287c47be35895b473c3a16653a"
+      "bytes": 3768676,
+      "sha256": "1a6edd460096abaf33321718c7b7f1b3306da5bfd37b2cfbb34ae38ce01ce378",
+      "path": "dataset/exams/APSC-Soil-Conservation-Ranger/2025/papers/25-2025-SCR-QP-GK.pdf"
     },
     {
       "group": "assam-forest",
@@ -1513,8 +1682,9 @@
       "cycle": "2025",
       "title": "Geology",
       "asset": "apsc-soil-conservation-ranger-2025-geology-pyq-soil-con-rngr.pdf",
-      "bytes": 5023659,
-      "sha256": "1215f213b9333355d3114c3b8adc754102b7c1b8273a47da8fc72dad84375b89"
+      "bytes": 5062072,
+      "sha256": "4938d2a3e490dd97f59490e835a94ad03bbfe3e5ffac6509d4a9384e28d9f2bb",
+      "path": "dataset/exams/APSC-Soil-Conservation-Ranger/2025/papers/Geology-PYQ-Soil-Con-Rngr.pdf"
     },
     {
       "group": "assam-forest",
@@ -1522,8 +1692,9 @@
       "cycle": "2025",
       "title": "Horticulture",
       "asset": "apsc-soil-conservation-ranger-2025-25-2025-scr-qp-horticulture.pdf",
-      "bytes": 1656393,
-      "sha256": "182134c992476675a8b10a5144e3e6fe3700402592aaf7ebd5ad997ae5fe5cf3"
+      "bytes": 1694503,
+      "sha256": "2fb4f77cc471a88b07c94d2118fcff774bed633c51192d36a56f0d77803753f9",
+      "path": "dataset/exams/APSC-Soil-Conservation-Ranger/2025/papers/25-2025-SCR-QP-Horticulture.pdf"
     },
     {
       "group": "assam-forest",
@@ -1531,8 +1702,9 @@
       "cycle": "2025",
       "title": "Physics",
       "asset": "apsc-soil-conservation-ranger-2025-physics-pyq-soil-con-rngr.pdf",
-      "bytes": 4994971,
-      "sha256": "a251443faa36d3147858287cb73713013f44bbec7b17c3d788c20c0279fff026"
+      "bytes": 5033588,
+      "sha256": "6108d79fe51df649487778ad9a446a125bfe43840363aea2e7dd2041706848cf",
+      "path": "dataset/exams/APSC-Soil-Conservation-Ranger/2025/papers/Physics-PYQ-Soil-Con-Rngr.pdf"
     },
     {
       "group": "assam-forest",
@@ -1540,8 +1712,9 @@
       "cycle": "2021",
       "title": "Question paper",
       "asset": "forest-guard-2021-paper.pdf",
-      "bytes": 4109735,
-      "sha256": "6b7bc1e444ce725f99457492aa15a48df9557b03851f9b233c4a3c7438f96e3d"
+      "bytes": 4054015,
+      "sha256": "8c4c490c6406c2b1fbb09b28a2b12210c2cdb9966f8ebfaa04b86d5a4d92967b",
+      "path": "dataset/exams/Forest-Guard/2021/papers/Paper.pdf"
     },
     {
       "group": "assam-health",
@@ -1549,8 +1722,9 @@
       "cycle": "2022",
       "title": "Technical",
       "asset": "dhs-grade-iii-2022-technical.pdf",
-      "bytes": 4907962,
-      "sha256": "adb7de94bc0663a3591d09670b0029488d398e857e0866139eee0e05fa49931d"
+      "bytes": 2898796,
+      "sha256": "0abfe2a8718e71b6df629ec96b024d41663afad981c14a0b9922d66f675580e0",
+      "path": "dataset/exams/DHS-Grade-III/2022/papers/Technical.pdf"
     },
     {
       "group": "assam-health",
@@ -1558,8 +1732,9 @@
       "cycle": "2021",
       "title": "Question paper",
       "asset": "dhs-grade-iii-2021-paper.pdf",
-      "bytes": 4701134,
-      "sha256": "e5d2706f8289917ad3697c574df0c10fadde0018af0872973a946f7b79cbf4d4"
+      "bytes": 2406531,
+      "sha256": "24600283b0aab0245c39d9e192c2b4e368dee2c06d73b388ca38e76e01349286",
+      "path": "dataset/exams/DHS-Grade-III/2021/papers/Paper.pdf"
     },
     {
       "group": "assam-health",
@@ -1567,10 +1742,11 @@
       "cycle": "2025",
       "title": "Grade III Non-Technical",
       "asset": "dme-2025-g3-nontechnical.pdf",
-      "bytes": 3357671,
-      "sha256": "d278e80a46eedac8981bb5d017223d5cfbf090cc18d97ab1753a20fb93a4ce16",
+      "bytes": 3117022,
+      "sha256": "2af611827d9b0519a82266e95237a659d8b6fffe225c88ed3d787d3113935299",
       "note": "Partial scan",
-      "practice": "dme-assam-2025-grade-3-non-technical-question-paper"
+      "practice": "dme-assam-2025-grade-3-non-technical-question-paper",
+      "path": "dataset/exams/DME/2025/papers/G3-NonTechnical.pdf"
     },
     {
       "group": "assam-health",
@@ -1578,10 +1754,11 @@
       "cycle": "2025",
       "title": "Grade III Technical",
       "asset": "dme-2025-g3-technical.pdf",
-      "bytes": 3468953,
-      "sha256": "566e6fcb084e5731bf068783a37d729428433923089f4039214e15b80bc6ae82",
+      "bytes": 1720612,
+      "sha256": "7f01ea28fca1f7ca1fd29a982f844d6a80773d6b45a7bb60eabad04d65ccae1e",
       "note": "Partial scan",
-      "practice": "dme-assam-2025-grade-3-technical-question-paper"
+      "practice": "dme-assam-2025-grade-3-technical-question-paper",
+      "path": "dataset/exams/DME/2025/papers/G3-Technical.pdf"
     },
     {
       "group": "assam-office",
@@ -1589,8 +1766,9 @@
       "cycle": "2024",
       "title": "General Studies",
       "asset": "apsc-computer-operator-2024-gs-compop-07-2024.pdf",
-      "bytes": 3877349,
-      "sha256": "59bd99f9e9f76c456bec8821d88ddde4d192ab052a5dc176817ffdd5582d41a4"
+      "bytes": 3717513,
+      "sha256": "ce8bc12275bb8821973d0fe40b3bdead074391845e35ffc7456b8e7edd3b897f",
+      "path": "dataset/exams/APSC-Computer-Operator/2024/papers/GS-CompOp-07-2024.pdf"
     },
     {
       "group": "assam-office",
@@ -1598,8 +1776,9 @@
       "cycle": "2025",
       "title": "General Studies",
       "asset": "apsc-grade-iv-2025-gradeiv-gs-30-2025.pdf",
-      "bytes": 2868935,
-      "sha256": "688a09f25589b512da6efbf0067ef9ba911f8ce0d8706567dbca8fdbf024d245"
+      "bytes": 2912757,
+      "sha256": "f1b46b8b350074e780f4b1cf14219bf4befe02f305878f09a43878e83d83dd4c",
+      "path": "dataset/exams/APSC-Grade-IV/2025/papers/GradeIV-GS-30-2025.pdf"
     },
     {
       "group": "assam-office",
@@ -1607,8 +1786,9 @@
       "cycle": "2024",
       "title": "General Assamese / Alternative English",
       "asset": "apsc-junior-administrative-assistant-2024-gen-assamese-alt-eng-jaa-24-2024.pdf",
-      "bytes": 641011,
-      "sha256": "eae5d6a4be0b7fd16ebf86b2b91385ad3b78f7a16b59d75a7f211d34baa6b30d"
+      "bytes": 669724,
+      "sha256": "d20e65cb4088ea758740936988127d7d49b238e7b01841ab1b3420b7b10a56fd",
+      "path": "dataset/exams/APSC-Junior-Administrative-Assistant/2024/papers/Gen-Assamese-Alt-Eng-JAA-24-2024.pdf"
     },
     {
       "group": "assam-office",
@@ -1616,8 +1796,9 @@
       "cycle": "2024",
       "title": "General English",
       "asset": "apsc-junior-administrative-assistant-2024-gen-eng-jaa-24-2024.pdf",
-      "bytes": 857694,
-      "sha256": "e18dfe831f8e9247445f2f03b822697f57e6a07fda1656da096784fdcabcb62e"
+      "bytes": 887505,
+      "sha256": "356d72c92ede22e164fc8ea2b56d7995670baec70d701359ef579cd6f270d37d",
+      "path": "dataset/exams/APSC-Junior-Administrative-Assistant/2024/papers/Gen-Eng-JAA-24-2024.pdf"
     },
     {
       "group": "assam-office",
@@ -1625,8 +1806,9 @@
       "cycle": "2024",
       "title": "General Studies",
       "asset": "apsc-junior-administrative-assistant-2024-precis-writing-drafting-gk-jaa-24-2024.pdf",
-      "bytes": 1329214,
-      "sha256": "85cf44139db064f35d50a6dfac4ed294f160a2e4e0e2cb23e870ff4cd29bba75"
+      "bytes": 1362860,
+      "sha256": "d5a002bd1688cab2c3a649dcd70471a979f7b3f0dafef95d4482b097bda7653b",
+      "path": "dataset/exams/APSC-Junior-Administrative-Assistant/2024/papers/Precis-writing-drafting-GK-JAA-24-2024.pdf"
     },
     {
       "group": "assam-office",
@@ -1634,8 +1816,9 @@
       "cycle": "2024",
       "title": "General Studies (2)",
       "asset": "apsc-junior-administrative-assistant-2024-question-paper-gs-jaa-24-2024.pdf",
-      "bytes": 4466428,
-      "sha256": "788666fe60fbe157f1a96ab4eaf666614c4142e62483b6b4a1dee114b8ef0afa"
+      "bytes": 4167202,
+      "sha256": "e4115d9974dab4d0e8463295e2b54f0028f00c3c66be63d468e61333c8b8e6c1",
+      "path": "dataset/exams/APSC-Junior-Administrative-Assistant/2024/papers/Question-Paper-GS-JAA-24-2024.pdf"
     },
     {
       "group": "assam-office",
@@ -1643,8 +1826,9 @@
       "cycle": "2024",
       "title": "Paper (2)",
       "asset": "apsc-junior-administrative-assistant-2024-jaa-computer-test-question-paper-24-2024.pdf",
-      "bytes": 1051283,
-      "sha256": "602ddc02a96bfbc740cf77eae54e71e788f8fc78a4454550847e748fccb43806"
+      "bytes": 1080173,
+      "sha256": "584a56dec462eb791c43d0c5cc3535947c3ac0405cc95ee636986a0b591f8f44",
+      "path": "dataset/exams/APSC-Junior-Administrative-Assistant/2024/papers/JAA-Computer-Test-Question-Paper-24-2024.pdf"
     },
     {
       "group": "assam-office",
@@ -1652,8 +1836,9 @@
       "cycle": "2024",
       "title": "General Studies",
       "asset": "apsc-stenographer-2024-steno-grade-i-paper-2025.pdf",
-      "bytes": 3549919,
-      "sha256": "3b96221583436c68e062196e7b32df2d196ff720d6379c50f4e35854353eaf46"
+      "bytes": 3583470,
+      "sha256": "7681a5475872437044d49920185f961584f0b90c7918a4864dc7eaa5244ecee3",
+      "path": "dataset/exams/APSC-Stenographer/2024/papers/STENO-Grade-I-paper-2025.pdf"
     },
     {
       "group": "assam-office",
@@ -1661,9 +1846,10 @@
       "cycle": "2020",
       "title": "Written paper (English scan)",
       "asset": "pnrd-2020-paper-english.pdf",
-      "bytes": 6298950,
-      "sha256": "8563814b5fdf9ade17f54107bc231ec3ef2f9e5120b6b3dd0fa50ccbc9e5156c",
-      "note": "Archived scan"
+      "bytes": 2982800,
+      "sha256": "6dcff24b15b808431c6eb4645364a8856ef6b6cdd7610f882733f04e12f0e2cd",
+      "note": "Archived scan",
+      "path": "dataset/exams/PNRD/2020/papers/Paper-English.pdf"
     },
     {
       "group": "assam-office",
@@ -1671,8 +1857,9 @@
       "cycle": "2018",
       "title": "Question paper",
       "asset": "secretariat-jaa-2018-paper.pdf",
-      "bytes": 16575682,
-      "sha256": "eb134496d9a904b239fa092521c4f6a3c21630e26d94434a9a14da8dbcd6b94e"
+      "bytes": 13234703,
+      "sha256": "1bde60c688a5ca7b4baa4d8b4aaf228513b46ffc2b1248c5b8dc1a91ea0b655c",
+      "path": "dataset/exams/Secretariat-JAA/2018/papers/Paper.pdf"
     },
     {
       "group": "assam-office",
@@ -1680,8 +1867,9 @@
       "cycle": "2023",
       "title": "Question paper",
       "asset": "gauhati-high-court-jaa-2023-paper.pdf",
-      "bytes": 5156319,
-      "sha256": "2ce1514c4e0a71bf0842a8f65e6d9917d9b4f3eac9407b20334c52b83351b431"
+      "bytes": 4898351,
+      "sha256": "f23eb0fdac0dd3057a9fd1f2ba82774ce19579352bf146866512a9cbe781c1ad",
+      "path": "dataset/exams/Gauhati-High-Court-JAA/2023/papers/Paper.pdf"
     },
     {
       "group": "assam-office",
@@ -1689,8 +1877,9 @@
       "cycle": "2018",
       "title": "Question paper",
       "asset": "gauhati-high-court-jaa-2018-paper.pdf",
-      "bytes": 465622,
-      "sha256": "830bbc066de62297eeb803fc1f96f6496ccdd0eda17cb6dff11793fe7c050675"
+      "bytes": 194450,
+      "sha256": "fe79a342bb014f68d205eddec2978798b61a274356cfe51ca5600a00c21c20b9",
+      "path": "dataset/exams/Gauhati-High-Court-JAA/2018/papers/Paper.pdf"
     },
     {
       "group": "assam-office",
@@ -1698,8 +1887,9 @@
       "cycle": "2014",
       "title": "Question paper",
       "asset": "gauhati-high-court-jaa-2014-paper.pdf",
-      "bytes": 898306,
-      "sha256": "0464e8f32d702dd43a6a39e7ce47bae9a5883320d3e0d1c877ebae24c32fd3cd"
+      "bytes": 627495,
+      "sha256": "edd4d6742512293a4d357b38b7d9df709693fde34e0cf3e0034f2db7f3443fb0",
+      "path": "dataset/exams/Gauhati-High-Court-JAA/2014/papers/Paper.pdf"
     },
     {
       "group": "assam-office",
@@ -1707,8 +1897,9 @@
       "cycle": "2012",
       "title": "Question paper",
       "asset": "gauhati-high-court-jaa-2012-paper.pdf",
-      "bytes": 7152891,
-      "sha256": "04b8fb681ba0012e71e7500d5ba1001c9ac845067e339db6835fce7cf15e604d"
+      "bytes": 6882448,
+      "sha256": "1ca67054cc616ab00b6e88ca88de37fff717bce6e2cb8328ea3f4b458a277b58",
+      "path": "dataset/exams/Gauhati-High-Court-JAA/2012/papers/Paper.pdf"
     },
     {
       "group": "assam-police",
@@ -1716,8 +1907,9 @@
       "cycle": "2026",
       "title": "Paper I",
       "asset": "apsc-home-guards-class-i-2026-home-guards-paper-i-qp-02-2026.pdf",
-      "bytes": 6322394,
-      "sha256": "d9be30dd9fa2ffd6656e35e2c4ef71b531d176ec4725e67ec8508c503229711c"
+      "bytes": 6363603,
+      "sha256": "0b5f24a0309fe2543fbff16cab8cbed2872d21b72fd3bf5f39f0cb9933c6aed1",
+      "path": "dataset/exams/APSC-Home-Guards-Class-I/2026/papers/Home-Guards-Paper-I-QP-02-2026.pdf"
     },
     {
       "group": "assam-police",
@@ -1725,8 +1917,9 @@
       "cycle": "2026",
       "title": "Paper II",
       "asset": "apsc-home-guards-class-i-2026-home-guards-paper-ii-qp-02-2026.pdf",
-      "bytes": 2309169,
-      "sha256": "ed4ddb3e31f77c1dc0145d63a7b750c62087610bbd93c1fae86463919bb10271"
+      "bytes": 2343587,
+      "sha256": "f1380fa31a0321d50568870871fb501959b9fd4ca9ef41695206a247f0da3c50",
+      "path": "dataset/exams/APSC-Home-Guards-Class-I/2026/papers/Home-Guards-Paper-II-QP-02-2026.pdf"
     },
     {
       "group": "assam-police",
@@ -1734,15 +1927,17 @@
       "cycle": "2025",
       "title": "Combined Written Test Paper II, Set A",
       "asset": "assam-police-constable-2025-cwt-p2-seta.pdf",
-      "bytes": 944745,
-      "sha256": "f76f1c6d29939dcba807c0c0751b9a49eea72bbfb765d962858e35e5dfb07e0a",
+      "bytes": 1051598,
+      "sha256": "d7a8aa57d927d842843bf7f01376be3c5b2ba4e627f23df2b143e288229dcadb",
       "note": "Archived scan",
       "practice": "assam-police-constable-2025-question-paper",
       "key": {
         "asset": "assam-police-constable-2025-cwt-p2-seta-answer-key.pdf",
-        "bytes": 15358,
-        "sha256": "75ff61f3ff4d6b94c79cd6beaabadc3f537efa6a2a8da46f526d314f28bfff5e"
-      }
+        "bytes": 39629,
+        "sha256": "c2dea39134a4f267e2d0e2293679b443696a35e0c541933a4f014eb1d1e2a686",
+        "path": "dataset/exams/Assam-Police-Constable/2025/answer_keys/CWT-P2-SetA_key.pdf"
+      },
+      "path": "dataset/exams/Assam-Police-Constable/2025/papers/CWT-P2-SetA.pdf"
     },
     {
       "group": "assam-police",
@@ -1750,14 +1945,16 @@
       "cycle": "2025",
       "title": "Combined Written Test Paper I, Set A",
       "asset": "assam-police-si-2025-cwt-p1-seta.pdf",
-      "bytes": 621244,
-      "sha256": "d66d295f89d0010f4b6938821a7e543317120e17a92c188b24be0c6e7e992c26",
+      "bytes": 716947,
+      "sha256": "7dd3ffbe626402f64bd8c20fdfc6c0e6ca3fc0c93036038cbfa3332d026c8e5d",
       "practice": "assam-police-si-2025-question-paper",
       "key": {
         "asset": "assam-police-si-2025-cwt-p1-seta-answer-key.pdf",
-        "bytes": 16976,
-        "sha256": "f4ac95df31eff7d6a439f2da3ecfd6710d2ab8de4e2a2b6399006a4600fd9d5d"
-      }
+        "bytes": 40805,
+        "sha256": "e03f5d74bcd8669ed3829bf4ad84665d40df408ead32efd6d4dc7e207adaa3d0",
+        "path": "dataset/exams/Assam-Police-SI/2025/answer_keys/CWT-P1-SetA_key.pdf"
+      },
+      "path": "dataset/exams/Assam-Police-SI/2025/papers/CWT-P1-SetA.pdf"
     },
     {
       "group": "assam-police",
@@ -1765,8 +1962,9 @@
       "cycle": "2019",
       "title": "Paper I",
       "asset": "assam-police-written-test-2019-paper-i.pdf",
-      "bytes": 1006771,
-      "sha256": "c0fac74fb08ba8ba588552448194dc3f5e6958eb470920a2217720c8998ad30f"
+      "bytes": 1035610,
+      "sha256": "d5f3f56cbdb1fbcfb900c386c74b507c05402563a06c3be91573e372183503cf",
+      "path": "dataset/exams/Assam-Police-Written-Test/2019/papers/Paper-I.pdf"
     },
     {
       "group": "assam-police",
@@ -1774,8 +1972,9 @@
       "cycle": "2019",
       "title": "Paper II",
       "asset": "assam-police-written-test-2019-paper-ii.pdf",
-      "bytes": 1126475,
-      "sha256": "1e521f6381c02e716b4a766ce6004b504376ad765422177416c13e7bf702a1d9"
+      "bytes": 1157492,
+      "sha256": "cd07a6836a30996687beaa36e72f8e57f083aeb5dc3dc454e5e52a079f38fa51",
+      "path": "dataset/exams/Assam-Police-Written-Test/2019/papers/Paper-II.pdf"
     },
     {
       "group": "assam-power",
@@ -1783,8 +1982,9 @@
       "cycle": "2016",
       "title": "Paper I",
       "asset": "apdcl-aao-2016-paper-i.pdf",
-      "bytes": 398486,
-      "sha256": "4e4901e27171cbd2a985494b25cdf66dc7aea4c9b32377482d283fc013260792"
+      "bytes": 509948,
+      "sha256": "70bfd5aeb7d89738d3b6b8313ad415eafde27056f8e05a4c3cbe0d99cacee73e",
+      "path": "dataset/exams/APDCL-AAO/2016/papers/Paper-I.pdf"
     },
     {
       "group": "assam-power",
@@ -1792,8 +1992,9 @@
       "cycle": "2016",
       "title": "Paper II",
       "asset": "apdcl-aao-2016-paper-ii.pdf",
-      "bytes": 957186,
-      "sha256": "821f884ed67a727b1e1540fba7fb8823249c7ef2d7e0b09c9ddd1cac6a375758"
+      "bytes": 1296024,
+      "sha256": "a83edc7403e51c7961845f76f3c29276e0b4c8ef4c6c0eff8a244b0860aa9c69",
+      "path": "dataset/exams/APDCL-AAO/2016/papers/Paper-II.pdf"
     },
     {
       "group": "assam-power",
@@ -1801,8 +2002,9 @@
       "cycle": "2024",
       "title": "Accountancy",
       "asset": "apsc-aegcl-assistant-accounts-officer-2024-paper-ii-part-ii-accountancy-aao-aegcl.pdf",
-      "bytes": 2431674,
-      "sha256": "855dacbca06e6a6b99cf228c622d718624a1e8b5b0d40ee6764205e8f4eb6e56"
+      "bytes": 2468672,
+      "sha256": "47e465b7c3898d4f34c35b71e855c88d71e390abb4c698257282962f4556ddf4",
+      "path": "dataset/exams/APSC-AEGCL-Assistant-Accounts-Officer/2024/papers/Paper-II-Part-II-Accountancy-AAO-AEGCL.pdf"
     },
     {
       "group": "assam-power",
@@ -1810,8 +2012,9 @@
       "cycle": "2024",
       "title": "General English",
       "asset": "apsc-aegcl-assistant-accounts-officer-2024-paper-i-part-i-general-english-aao-aegcl.pdf",
-      "bytes": 1228090,
-      "sha256": "0d4f26d4f62df6734b37ddfc51be0f838c67677a51a2a119241bdd6380b1647b"
+      "bytes": 1262810,
+      "sha256": "d264c88a2b9e9aeb427e67d4158c4d2bb9d8708706bcc577c328a9b284374ee0",
+      "path": "dataset/exams/APSC-AEGCL-Assistant-Accounts-Officer/2024/papers/Paper-I-Part-I-General-English-AAO-AEGCL.pdf"
     },
     {
       "group": "assam-power",
@@ -1819,8 +2022,9 @@
       "cycle": "2024",
       "title": "General Studies",
       "asset": "apsc-aegcl-assistant-accounts-officer-2024-paper-i-part-ii-general-knowledge-aao-aegcl.pdf",
-      "bytes": 4428056,
-      "sha256": "51c9e696561babeb23c151d44a61a037af22831daf901f62b799d3322afda9ad"
+      "bytes": 4461365,
+      "sha256": "ab78c1c385743455dc1ef3370deb81e7c42a34b3afa3697d999544a2d939f4d0",
+      "path": "dataset/exams/APSC-AEGCL-Assistant-Accounts-Officer/2024/papers/Paper-I-Part-II-General-Knowledge-AAO-AEGCL.pdf"
     },
     {
       "group": "assam-power",
@@ -1828,8 +2032,9 @@
       "cycle": "2024",
       "title": "Mathematics",
       "asset": "apsc-aegcl-assistant-accounts-officer-2024-paper-ii-part-ii-mathematics-aao-aegcl.pdf",
-      "bytes": 2236421,
-      "sha256": "e3b0c96fcb203d881897b1ae3cf77877245464461f8565041621f55c47fe8273"
+      "bytes": 2279430,
+      "sha256": "90d58078ea4c7daea4ff56e19f792727b6d633c0a49ed5e007663825bcc9669e",
+      "path": "dataset/exams/APSC-AEGCL-Assistant-Accounts-Officer/2024/papers/Paper-II-Part-II-Mathematics-AAO-AEGCL.pdf"
     },
     {
       "group": "assam-power",
@@ -1837,8 +2042,9 @@
       "cycle": "2024",
       "title": "Mathematics (2)",
       "asset": "apsc-aegcl-assistant-accounts-officer-2024-paper-ii-part-i-general-mathematics-aao-aegcl.pdf",
-      "bytes": 248061,
-      "sha256": "b4dcbcf47cac7bef9d6f8b2ec1a9055b758113ae16b0a5a756637545d01f4a17"
+      "bytes": 275005,
+      "sha256": "55ea9e9f51f3ff85161e85ec447d2b59885d0a9aad8c3519a677e6e6da10f54a",
+      "path": "dataset/exams/APSC-AEGCL-Assistant-Accounts-Officer/2024/papers/Paper-II-Part-I-General-Mathematics-AAO-AEGCL.pdf"
     },
     {
       "group": "assam-power",
@@ -1846,8 +2052,9 @@
       "cycle": "2024",
       "title": "Statistics",
       "asset": "apsc-aegcl-assistant-accounts-officer-2024-paper-ii-part-ii-statistics-aao-aegcl.pdf",
-      "bytes": 2185648,
-      "sha256": "ad23bc03565a4e0b84b15b9e12e9dffdabe8aab71db58f158eaf28da8ff6bfce"
+      "bytes": 2221901,
+      "sha256": "620757412bd2efbdce4fee613b86994d38e149253a42c4d830157b0385681c47",
+      "path": "dataset/exams/APSC-AEGCL-Assistant-Accounts-Officer/2024/papers/Paper-II-Part-II-Statistics-AAO-AEGCL.pdf"
     },
     {
       "group": "assam-power",
@@ -1855,8 +2062,9 @@
       "cycle": "2023",
       "title": "General Studies",
       "asset": "apsc-aegcl-assistant-manager-2023-am-aegcl-gs-13-2023.pdf",
-      "bytes": 5751341,
-      "sha256": "39b9481e54a01893cae5ad9e40443f2fa231fa4b5b735e50e211fa7795c831fc"
+      "bytes": 5788740,
+      "sha256": "146e11793dbc9c83cd4483ce8f359b28980bfcd19adb8bb81a6030fea1928356",
+      "path": "dataset/exams/APSC-AEGCL-Assistant-Manager/2023/papers/AM-AEGCL-GS-13-2023.pdf"
     },
     {
       "group": "assam-power",
@@ -1864,8 +2072,9 @@
       "cycle": "2023",
       "title": "General Studies",
       "asset": "apsc-aegcl-junior-manager-2023-gs-jr-manager-aegcl-14-2023.pdf",
-      "bytes": 4136919,
-      "sha256": "4185a376ad7d18e3332a1e6d993f6b385b8b716284411f6452a25c334b846df1"
+      "bytes": 4171691,
+      "sha256": "90745e066b3cf66df1c32ddbba3b29823999a1e470873786acf2bf275850cf08",
+      "path": "dataset/exams/APSC-AEGCL-Junior-Manager/2023/papers/GS-JR-Manager-AEGCL-14-2023.pdf"
     },
     {
       "group": "assam-power",
@@ -1873,8 +2082,9 @@
       "cycle": "2024",
       "title": "Accountancy",
       "asset": "apsc-apdcl-assistant-accounts-officer-2024-paper-ii-part-ii-accountancy-aao-apdcl.pdf",
-      "bytes": 13069739,
-      "sha256": "7d74769b737a073e040ceca6ac3a4f28d93a8c779b2e15ba1dd322ab13c6635d"
+      "bytes": 13113690,
+      "sha256": "c703a51d9bd03c5bf3e8ffd9a5556f29700701140b4c32413444b4ca0708848b",
+      "path": "dataset/exams/APSC-APDCL-Assistant-Accounts-Officer/2024/papers/Paper-II-Part-II-Accountancy-AAO-APDCL.pdf"
     },
     {
       "group": "assam-power",
@@ -1882,8 +2092,9 @@
       "cycle": "2024",
       "title": "General English",
       "asset": "apsc-apdcl-assistant-accounts-officer-2024-paper-i-part-i-general-english-aao-apdcl.pdf",
-      "bytes": 682600,
-      "sha256": "41bbb1fe2e04f52b20cc1fa046c85f64249c0c6fd844d1d82a8b106632638f6a"
+      "bytes": 712098,
+      "sha256": "cab55bcda658355d37c44166d542412189d2819fd3b77936b8a2ae1345391a36",
+      "path": "dataset/exams/APSC-APDCL-Assistant-Accounts-Officer/2024/papers/Paper-I-Part-I-General-English-AAO-APDCL.pdf"
     },
     {
       "group": "assam-power",
@@ -1891,8 +2102,9 @@
       "cycle": "2024",
       "title": "General Studies",
       "asset": "apsc-apdcl-assistant-accounts-officer-2024-paper-i-part-ii-general-knowledege-aao-apdcl.pdf",
-      "bytes": 2570486,
-      "sha256": "e95417554c82ac00a3a300172408760aae9111714eeeab88f993bca48533a722"
+      "bytes": 2605206,
+      "sha256": "abd5acb4f11c96f9962ed7078cd29aa8f33f5976cf5975b52035e9fe899963ce",
+      "path": "dataset/exams/APSC-APDCL-Assistant-Accounts-Officer/2024/papers/Paper-I-Part-II-General-Knowledege-AAO-APDCL.pdf"
     },
     {
       "group": "assam-power",
@@ -1900,8 +2112,9 @@
       "cycle": "2024",
       "title": "Mathematics",
       "asset": "apsc-apdcl-assistant-accounts-officer-2024-paper-ii-part-ii-mathematics-aao-apdcl.pdf",
-      "bytes": 3864295,
-      "sha256": "d056f01d16efcff1177d50fd45dd4cf5e3703b00474b090b7a500cb54846cb22"
+      "bytes": 3898775,
+      "sha256": "7427c2d5f86481ce0d1c1ba29b12e302541d2f88795514d56bca4e8a3ed1bc78",
+      "path": "dataset/exams/APSC-APDCL-Assistant-Accounts-Officer/2024/papers/Paper-II-Part-II-Mathematics-AAO-APDCL.pdf"
     },
     {
       "group": "assam-power",
@@ -1909,8 +2122,9 @@
       "cycle": "2024",
       "title": "Mathematics (2)",
       "asset": "apsc-apdcl-assistant-accounts-officer-2024-paper-ii-part-i-mathematics-aao-apdcl.pdf",
-      "bytes": 209777,
-      "sha256": "28aad055fbe542ea5a708254ddd6f4b49fdf3389e4e66dcbf452c697e919f14c"
+      "bytes": 236721,
+      "sha256": "3ab39246c4d61233aad706fcb05fb13d4ded26b08f04b249582eca18b87fc98b",
+      "path": "dataset/exams/APSC-APDCL-Assistant-Accounts-Officer/2024/papers/Paper-II-Part-I-Mathematics-AAO-APDCL.pdf"
     },
     {
       "group": "assam-power",
@@ -1918,8 +2132,9 @@
       "cycle": "2024",
       "title": "Statistics",
       "asset": "apsc-apdcl-assistant-accounts-officer-2024-paper-ii-part-ii-statistics-aao-apdcl.pdf",
-      "bytes": 3755882,
-      "sha256": "2d96dab66b3c6f4ce9a94f6bbed5e181cd515479862d0f47e9beccea3ba0264b"
+      "bytes": 3797270,
+      "sha256": "8f946af5ef33999856d35d80ff7fc0740300d6ce97b6f4192c9b523e5fdb5810",
+      "path": "dataset/exams/APSC-APDCL-Assistant-Accounts-Officer/2024/papers/Paper-II-Part-II-Statistics-AAO-APDCL.pdf"
     },
     {
       "group": "assam-power",
@@ -1927,8 +2142,9 @@
       "cycle": "2023",
       "title": "General Studies",
       "asset": "apsc-apdcl-assistant-manager-2023-asst-mana-apdcl-gs-06-2023.pdf",
-      "bytes": 2454591,
-      "sha256": "74ff373bcc14e890063fa083c98e94d16ba72276a51bac11bac6069f99858359"
+      "bytes": 2490625,
+      "sha256": "a7132db66bad8253fc1d51a9f39d5ce5324e4061e2b6e0e49890bc6c26d6ef7a",
+      "path": "dataset/exams/APSC-APDCL-Assistant-Manager/2023/papers/Asst-Mana-APDCL-GS-06-2023.pdf"
     },
     {
       "group": "assam-power",
@@ -1936,8 +2152,9 @@
       "cycle": "2023",
       "title": "General Studies",
       "asset": "apsc-apdcl-assistant-manager-hr-2023-asst-mana-hr-gs-apdcl-07-2023.pdf",
-      "bytes": 2666899,
-      "sha256": "32cfb4537d659a1aab9246fc1f474eb9d63cd46796784ceaadba43eed24f1906"
+      "bytes": 2704231,
+      "sha256": "4d407212a1fe5ad7313416b1dc2d1ee60ef94e501e90116f70c7bb035a0ccd3d",
+      "path": "dataset/exams/APSC-APDCL-Assistant-Manager-HR/2023/papers/Asst-Mana-HR-GS-APDCL-07-2023.pdf"
     },
     {
       "group": "assam-power",
@@ -1945,8 +2162,9 @@
       "cycle": "2023",
       "title": "Human Resource",
       "asset": "apsc-apdcl-assistant-manager-hr-2023-asst-mana-hr-apdcl-07-2023.pdf",
-      "bytes": 2798657,
-      "sha256": "891ec21f970476ec6f49a9453801199c8fe74f6f0a31eeed63707c33e852241c"
+      "bytes": 2834691,
+      "sha256": "2e58a2acb29b5cd040cd5eb146bbf4509ac84662a31c422af40304595d9f611c",
+      "path": "dataset/exams/APSC-APDCL-Assistant-Manager-HR/2023/papers/Asst-Mana-HR-APDCL-07-2023.pdf"
     },
     {
       "group": "assam-power",
@@ -1954,8 +2172,9 @@
       "cycle": "2023",
       "title": "General Studies",
       "asset": "apsc-apdcl-junior-manager-2023-jun-mana-gs-apdcl-08-2023.pdf",
-      "bytes": 2489407,
-      "sha256": "08035bd69e16aed7ea0ce06dcf816da93dc854e49082805b0b84ae562e3ce03d"
+      "bytes": 2524127,
+      "sha256": "498b4b770c161254dc1c809edc81eec37f4ea9bbff225aa4a2dca255bbd24277",
+      "path": "dataset/exams/APSC-APDCL-Junior-Manager/2023/papers/Jun-Mana-GS-APDCL-08-2023.pdf"
     },
     {
       "group": "assam-power",
@@ -1963,8 +2182,9 @@
       "cycle": "2023",
       "title": "General Studies",
       "asset": "apsc-apgcl-assistant-manager-2023-asst-manager-apgcl-gs-11-2023.pdf",
-      "bytes": 3310221,
-      "sha256": "781df92bc0e62597d1a47fae3bf0fe04007c654f0312d4bb747b146fe7bc354b"
+      "bytes": 3347553,
+      "sha256": "2bd563e19c17ea23b80a10d98c464d171532959f4629546cffc91348791ce977",
+      "path": "dataset/exams/APSC-APGCL-Assistant-Manager/2023/papers/Asst-Manager-APGCL-GS-11-2023.pdf"
     },
     {
       "group": "assam-power",
@@ -1972,8 +2192,9 @@
       "cycle": "2023",
       "title": "Human Resource",
       "asset": "apsc-apgcl-assistant-manager-2023-asst-manager-apgcl-hr-11-2023.pdf",
-      "bytes": 2241090,
-      "sha256": "e39416abdcc02e9e39a7927060c761b1f4b742629e5a5700b108934381fc2a61"
+      "bytes": 2275810,
+      "sha256": "bd763e4ab0a1bc22f40602092ca0cd802e9c5e43d823a39d49d273c44920fe28",
+      "path": "dataset/exams/APSC-APGCL-Assistant-Manager/2023/papers/Asst-Manager-APGCL-HR-11-2023.pdf"
     },
     {
       "group": "assam-power",
@@ -1981,8 +2202,9 @@
       "cycle": "2023",
       "title": "General Studies",
       "asset": "apsc-apgcl-junior-manager-2023-gs-jr-manager-apgcl-12-2023.pdf",
-      "bytes": 4050936,
-      "sha256": "45bf43629f63b494b3c5aa07b52507016e2e9a3995d7926a2de48dd1933595c6"
+      "bytes": 4093426,
+      "sha256": "b32e3f559f3f83dbc442083652c8c66c569870eeb8c7de9cb4267dc234ac6141",
+      "path": "dataset/exams/APSC-APGCL-Junior-Manager/2023/papers/GS-JR-Manager-APGCL-12-2023.pdf"
     },
     {
       "group": "assam-tet",
@@ -1990,9 +2212,10 @@
       "cycle": "2021",
       "title": "Paper I",
       "asset": "hs-tet-2021-paper-i.pdf",
-      "bytes": 493630,
-      "sha256": "be873388cc1319068e8421e90ec0302e0b0eb69a74cb396fc7af7a8685084034",
-      "practice": "assam-tet-2021-paper-i-question-paper"
+      "bytes": 546120,
+      "sha256": "223fffed6199bd561563cc84527aca21065b73251d037be99504f1980fb4035d",
+      "practice": "assam-tet-2021-paper-i-question-paper",
+      "path": "dataset/exams/HS-TET/2021/papers/Paper-I.pdf"
     },
     {
       "group": "assam-tet",
@@ -2000,9 +2223,10 @@
       "cycle": "2021",
       "title": "Paper II (Commerce)",
       "asset": "hs-tet-2021-paper-ii.pdf",
-      "bytes": 406008,
-      "sha256": "4781ec236d447af668a56ae9818a48d8b487b8751d5136593f6507121b1989cf",
-      "practice": "assam-tet-2021-paper-ii-question-paper"
+      "bytes": 465884,
+      "sha256": "6ea6012d06c04fa4b3a141dc62a1038ebab6aeae3555e3bbc5c79511125e30c5",
+      "practice": "assam-tet-2021-paper-ii-question-paper",
+      "path": "dataset/exams/HS-TET/2021/papers/Paper-II.pdf"
     },
     {
       "group": "assam-tet",
@@ -2010,8 +2234,9 @@
       "cycle": "2021",
       "title": "Paper II (Option C)",
       "asset": "hs-tet-2021-paper-ii-optionc.pdf",
-      "bytes": 452444,
-      "sha256": "f0362865264ce9fe00842eb0e37ec9708aa7fb31ff62f8e23963fd6ef2a0fa1e"
+      "bytes": 512989,
+      "sha256": "cdc9bfe0d083997c9e5e6a60aa6f24c7e941ca2aad7420bffb17f0d0f587a524",
+      "path": "dataset/exams/HS-TET/2021/papers/Paper-II-OptionC.pdf"
     },
     {
       "group": "assam-tet",
@@ -2019,8 +2244,9 @@
       "cycle": "2025",
       "title": "Paper I",
       "asset": "tet-cum-recruitment-2025-paper-i.pdf",
-      "bytes": 9036953,
-      "sha256": "9cc8595abaaf8aa138bc920fab867129ddda926941a68b545d9983bfcabcaaba"
+      "bytes": 1118023,
+      "sha256": "d67dccec7f14447b6323a560ab6ccc2628d69314ce7d4ae9c3f75912323cd110",
+      "path": "dataset/exams/TET-cum-Recruitment/2025/papers/Paper-I.pdf"
     },
     {
       "group": "assam-tet",
@@ -2028,8 +2254,9 @@
       "cycle": "2025",
       "title": "Paper II",
       "asset": "tet-cum-recruitment-2025-paper-ii.pdf",
-      "bytes": 10320025,
-      "sha256": "4c33746e234c4fcae3b9d2d0703b0b74413c423f24604286170aeb5c46ab2e3b"
+      "bytes": 1206615,
+      "sha256": "465763d33c9b0d1e25b35a2cfc65815ad1994f6b5a4e6283916034050b70254c",
+      "path": "dataset/exams/TET-cum-Recruitment/2025/papers/Paper-II.pdf"
     },
     {
       "group": "assam-tet",
@@ -2037,8 +2264,9 @@
       "cycle": "2024",
       "title": "BTR Graduate Teacher",
       "asset": "tet-cum-recruitment-2024-btr-graduate-teacher.pdf",
-      "bytes": 22828955,
-      "sha256": "dcaeff307342b3c2436160ad0cb8f97305ff5d543c08314639f127fc47f29a72"
+      "bytes": 18743445,
+      "sha256": "cdec68459f3e03fc6e78dad08aced77683392a436b5a9746c4002d68fb8d4935",
+      "path": "dataset/exams/TET-cum-Recruitment/2024/papers/BTR-Graduate-Teacher.pdf"
     },
     {
       "group": "assam-tet",
@@ -2046,8 +2274,9 @@
       "cycle": "2026",
       "title": "Special Paper I",
       "asset": "tet-2026-special-paper-i.pdf",
-      "bytes": 1287729,
-      "sha256": "88fec6233c7a796779d9bef2cca1be7b564d126575ed044fd1d862007df4c6f3"
+      "bytes": 1448774,
+      "sha256": "6540a76d3020db64423d06c77e38ea0d76c6680016395f9f564783c36bbee7ad",
+      "path": "dataset/exams/TET/2026/papers/Special-Paper-I.pdf"
     },
     {
       "group": "assam-tet",
@@ -2055,8 +2284,9 @@
       "cycle": "2026",
       "title": "Special Paper II",
       "asset": "tet-2026-special-paper-ii.pdf",
-      "bytes": 1619775,
-      "sha256": "058e88155bd3dbab1cbe97c76060d80e1bc88b0eccc2a72408418c89ce28eaae"
+      "bytes": 1817247,
+      "sha256": "1153d699296ba0708de7865c41fa55148d8df43ecf918580210695477f2ee1f3",
+      "path": "dataset/exams/TET/2026/papers/Special-Paper-II.pdf"
     },
     {
       "group": "assam-tet",
@@ -2064,8 +2294,9 @@
       "cycle": "2023",
       "title": "Paper I",
       "asset": "tet-2023-paper-i.pdf",
-      "bytes": 498429,
-      "sha256": "36736dd3e9c21baea57baad2eb009af432c02f056bb702f5b6a526643e343749"
+      "bytes": 666851,
+      "sha256": "e8613bb6759dc71a2b5222d709e9f48c2f7e5b208dddfb9beb0979cb3eb54093",
+      "path": "dataset/exams/TET/2023/papers/Paper-I.pdf"
     },
     {
       "group": "assam-tet",
@@ -2073,8 +2304,9 @@
       "cycle": "2023",
       "title": "Paper II",
       "asset": "tet-2023-paper-ii.pdf",
-      "bytes": 562135,
-      "sha256": "0e2c8f29a6d26c8744d72dfbf333512171af56766e2066b06d2402fb4c3fb4d8"
+      "bytes": 762602,
+      "sha256": "90eb9545feb1459a1639ee2f5fa7368371d0a4ac4c384e160cc31c58df540ba2",
+      "path": "dataset/exams/TET/2023/papers/Paper-II.pdf"
     },
     {
       "group": "assam-tet",
@@ -2082,8 +2314,9 @@
       "cycle": "2021",
       "title": "Paper I",
       "asset": "tet-2021-paper-i.pdf",
-      "bytes": 1918049,
-      "sha256": "98163ff6a4db4fd6c5556103db352549ae30a1363fc43fe19d86327e453c6e34"
+      "bytes": 2043532,
+      "sha256": "8669de2253fecb6549d36e8c99a59575babb700bc54c37383ce48c4b81bd5334",
+      "path": "dataset/exams/TET/2021/papers/Paper-I.pdf"
     },
     {
       "group": "assam-tet",
@@ -2091,8 +2324,9 @@
       "cycle": "2021",
       "title": "Paper II",
       "asset": "tet-2021-paper-ii.pdf",
-      "bytes": 2504428,
-      "sha256": "2759fef46615486715e853066c05f0fa283abb0cbac2ad939416d4070a7936c1"
+      "bytes": 2675879,
+      "sha256": "479a2d6fae9896aac78cde20ca59cb43292e1e45e506d0530663b05eeea14907",
+      "path": "dataset/exams/TET/2021/papers/Paper-II.pdf"
     },
     {
       "group": "assam-tet",
@@ -2100,9 +2334,10 @@
       "cycle": "2021",
       "title": "Special Paper I",
       "asset": "tet-2021-special-paper-i.pdf",
-      "bytes": 805477,
-      "sha256": "f002e666161b140a134d335415eb3b1f4fcf7ac1ffd22764935b112ff3715893",
-      "practice": "assam-tet-2021-special-paper-i-question-paper"
+      "bytes": 886362,
+      "sha256": "92c2643dfb93b32357f782415fb032f0207c433ccb585d61d8472799bbc9d04b",
+      "practice": "assam-tet-2021-special-paper-i-question-paper",
+      "path": "dataset/exams/TET/2021/papers/Special-Paper-I.pdf"
     },
     {
       "group": "assam-tet",
@@ -2110,8 +2345,9 @@
       "cycle": "2019",
       "title": "Paper I",
       "asset": "tet-2019-paper-i.pdf",
-      "bytes": 913765,
-      "sha256": "9629886c8d1b9847673d35ce188889ebfa6716b747ce038b6d6feeb39193ce6f"
+      "bytes": 990302,
+      "sha256": "a390f49177d701ec66187ea6928868b77b196d07a33e611366bb774d71b86844",
+      "path": "dataset/exams/TET/2019/papers/Paper-I.pdf"
     },
     {
       "group": "assam-tet",
@@ -2119,8 +2355,9 @@
       "cycle": "2019",
       "title": "Paper II",
       "asset": "tet-2019-paper-ii.pdf",
-      "bytes": 1147991,
-      "sha256": "c326e3dc1e174b1c411cc3cfc4b9d4f977b3d8fd4f1b7b9482dbb48ec2bb8462"
+      "bytes": 1225943,
+      "sha256": "99515298a7dbb77cecf36bde1d0b83857360c0670ef85c7ee9afea1706373f68",
+      "path": "dataset/exams/TET/2019/papers/Paper-II.pdf"
     },
     {
       "group": "dibru-bed",
@@ -2128,9 +2365,10 @@
       "cycle": "2023",
       "title": "Question paper",
       "asset": "dibrugarh-university-bed-cet-2023-paper.pdf",
-      "bytes": 21806836,
-      "sha256": "b2d1b03a17a1efee1efe4a0a9c255a65fb616ba1985fa4005c1d18e91759c6ce",
-      "note": "Archived scan"
+      "bytes": 20621304,
+      "sha256": "fe320fe077072d707f685244a08d0ddda7f92c4d226ac6e94f745f7492558263",
+      "note": "Archived scan",
+      "path": "dataset/exams/Dibrugarh-University-BEd-CET/2023/papers/Paper.pdf"
     },
     {
       "group": "dibru-bed",
@@ -2138,9 +2376,10 @@
       "cycle": "2022",
       "title": "Question paper",
       "asset": "dibrugarh-university-bed-cet-2022-paper.pdf",
-      "bytes": 6769001,
-      "sha256": "c685594657300e47db9f737e59c5f5d280f579986bca3f5f281026b732fd5d4c",
-      "note": "Archived scan"
+      "bytes": 5919793,
+      "sha256": "4d24ffefc73fcbcadf6f014daaaf30622794799ee4c22ed2969f2edfbea1d1bd",
+      "note": "Archived scan",
+      "path": "dataset/exams/Dibrugarh-University-BEd-CET/2022/papers/Paper.pdf"
     },
     {
       "group": "dibru-bed",
@@ -2148,9 +2387,10 @@
       "cycle": "2020",
       "title": "Question paper",
       "asset": "dibrugarh-university-bed-cet-2020-paper.pdf",
-      "bytes": 5735252,
-      "sha256": "d718945f7fe916a03c649c0483c3546605e9db71087ffe88ab6302844c3d0526",
-      "note": "Archived scan"
+      "bytes": 4791242,
+      "sha256": "683a4cdf08b0ca6a98c9627f29df1ae9f9e54869bfc07ed622dd1cec6b98e9b9",
+      "note": "Archived scan",
+      "path": "dataset/exams/Dibrugarh-University-BEd-CET/2020/papers/Paper.pdf"
     },
     {
       "group": "dibru-bed",
@@ -2158,9 +2398,10 @@
       "cycle": "2019",
       "title": "Question paper",
       "asset": "dibrugarh-university-bed-cet-2019-paper.pdf",
-      "bytes": 7433710,
-      "sha256": "75f4229160b71c0d661d0bec40e155a4cc48ff7dbaf7518b0596ee179ea206c5",
-      "note": "Archived scan"
+      "bytes": 6366795,
+      "sha256": "93321f8e784e9aae78213c169f91f052a241413ef1533b834ca7c3471a8cd3c9",
+      "note": "Archived scan",
+      "path": "dataset/exams/Dibrugarh-University-BEd-CET/2019/papers/Paper.pdf"
     },
     {
       "group": "dibru-bed",
@@ -2168,9 +2409,11 @@
       "cycle": "2018",
       "title": "Question paper",
       "asset": "dibrugarh-university-bed-cet-2018-paper.pdf",
-      "bytes": 5726776,
-      "sha256": "f355431f4a9a9b910fdc1db12fd4b8d0e288009438a1aa036fe3c5a03f00e0b3",
-      "note": "Archived scan"
+      "bytes": 4772416,
+      "sha256": "17251d1ce1a8c5ba2210514a2e0ae7be07c0ace710c6451df13cbf02243f56d9",
+      "note": "Archived scan",
+      "path": "dataset/exams/Dibrugarh-University-BEd-CET/2018/papers/Paper.pdf"
     }
-  ]
+  ],
+  "files": "https://raw.githubusercontent.com/axomrank/assam-exam-pyq/main"
 }

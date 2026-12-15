@@ -51,5 +51,5 @@ For departmental APSC recruitments it refers to the advertisement year in the ar
 
 ## Sources
 
-- [AxomRank original question-paper PDF archive](https://github.com/axomrank/assam-exam-pyq/releases/tag/pyq-original-pdfs-v1), with direct links to preserved source files.
+- [AxomRank question-paper download page](https://pyq.axomrank.com/download/), the same files with a light AxomRank mark and footer added.
 - [AxomRank open previous-year question dataset](https://github.com/axomrank/assam-exam-pyq), transcriptions and answer provenance for covered papers.

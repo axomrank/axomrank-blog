@@ -32,5 +32,5 @@ Yes. The 2025 Constable and SI rows link to the corresponding online practice pa
 
 ## Sources
 
-- [AxomRank original question-paper PDF archive](https://github.com/axomrank/assam-exam-pyq/releases/tag/pyq-original-pdfs-v1), preserved files in the download table.
+- [AxomRank question-paper download page](https://pyq.axomrank.com/download/), the same files as in the download table. They are the original papers with a light AxomRank mark and footer added.
 - [State Level Police Recruitment Board Assam](https://www.slprbassam.in/), written-test and answer-key notices.

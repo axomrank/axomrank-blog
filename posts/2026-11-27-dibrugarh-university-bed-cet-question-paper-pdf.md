@@ -7,7 +7,7 @@ tags: PYQ
 download_collection: dibru-bed
 ---
 
-Download the available **Dibrugarh University B.Ed. Common Entrance Test** question-paper scans by year. These archived third-party scans preserve the source files, including any cover pages, watermarks and annotations.
+Download the available **Dibrugarh University B.Ed. Common Entrance Test** question-paper scans by year. These are archived scans. Third-party watermarks and advert pages have been removed, handwritten marks remain, and each page carries a light AxomRank mark.
 
 ## Download the question papers
 
@@ -31,5 +31,5 @@ Solve the questions independently. Use only a matching verified answer key if on
 
 ## Sources
 
-- [AxomRank original question-paper PDF archive](https://github.com/axomrank/assam-exam-pyq/releases/tag/pyq-original-pdfs-v1), preserved files in the download table.
+- [AxomRank question-paper download page](https://pyq.axomrank.com/download/), the same files as in the download table. They are the original papers with a light AxomRank mark and footer added.
 - [Dibrugarh University](https://dibru.ac.in/), admission notices and entrance test information.

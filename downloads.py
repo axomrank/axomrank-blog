@@ -7,14 +7,13 @@ import json
 
 def load(path):
     archive = json.loads(path.read_text(encoding="utf-8"))
-    base = archive["release"].replace("/releases/tag/", "/releases/download/")
     groups = defaultdict(list)
     practice = {}
 
     for paper in archive["papers"]:
         for asset in (paper, paper.get("key")):
             if asset:
-                asset["url"] = f"{base}/{asset['asset']}"
+                asset["url"] = f"{archive['files']}/{asset['path']}"
         groups[paper["group"]].append(paper)
         if slug := paper.get("practice"):
             practice[slug] = paper

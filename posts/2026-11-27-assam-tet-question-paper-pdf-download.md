@@ -32,5 +32,5 @@ A row marked partial scan indicates known missing pages. Check the page sequence
 
 ## Sources
 
-- [AxomRank original question-paper PDF archive](https://github.com/axomrank/assam-exam-pyq/releases/tag/pyq-original-pdfs-v1), preserved files in the download table.
+- [AxomRank question-paper download page](https://pyq.axomrank.com/download/), the same files as in the download table. They are the original papers with a light AxomRank mark and footer added.
 - [ASSEB Division I Special Assam TET portal](https://sebamis.sebaonline.org/spltet2026/), official booklet and syllabus collection.

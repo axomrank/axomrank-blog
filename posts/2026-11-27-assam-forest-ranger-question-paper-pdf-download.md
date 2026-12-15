@@ -31,5 +31,5 @@ The APSC recruitment files are grouped by the advertisement cycle recorded in th
 
 ## Sources
 
-- [AxomRank original question-paper PDF archive](https://github.com/axomrank/assam-exam-pyq/releases/tag/pyq-original-pdfs-v1), preserved files in the download table.
+- [AxomRank question-paper download page](https://pyq.axomrank.com/download/), the same files as in the download table. They are the original papers with a light AxomRank mark and footer added.
 - [Assam Public Service Commission](https://apsc.nic.in/), examination and question-paper notices.
